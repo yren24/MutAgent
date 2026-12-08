@@ -1,0 +1,51 @@
+{
+  "task": "fitness",
+  "note": "ProteinGym assay SUMO1_HUMAN_Weile_2017: features are selected and validated on the assay itself, with mutated positions as groups.",
+  "datasets": {
+    "SUMO1_HUMAN_Weile_2017": {
+      "role": "train",
+      "spec": "configs/datasets/SUMO1_HUMAN_Weile_2017.json",
+      "featurize": true
+    }
+  },
+  "allow_downloads": false,
+  "protocol_template": "mutagent/protocols/fitness.json",
+  "protocol_overrides": {
+    "selection": {
+      "run_name": "sumo1_human_weile_2017",
+      "group_table": "data/external/ProteinGym/tables/SUMO1_HUMAN_Weile_2017_positions.tsv"
+    },
+    "validation": {
+      "out_dir": "output/fitness/SUMO1_HUMAN_Weile_2017/validation"
+    }
+  },
+  "budget": {
+    "gpu_array_tasks": 8
+  },
+  "executor": {
+    "mode": "slurm"
+  },
+  "remote_root": "jobs",
+  "remote_prefix": "output/fitness",
+  "runs_dir": "runs/fitness/SUMO1_HUMAN_Weile_2017",
+  "memory_dir": "mutagent/knowledge",
+  "registry": "runs/fitness/SUMO1_HUMAN_Weile_2017/registry.jsonl",
+  "llm": {
+    "provider": "shadow",
+    "shadow": "openai",
+    "model": "gpt-6.1-sol"
+  },
+  "code_files": [
+    "jobs/featurize.py",
+    "jobs/pairwise_terms.py",
+    "jobs/feature_inversion.py",
+    "jobs/select_features.py",
+    "jobs/gbt_eval.py",
+    "jobs/train_predict.py",
+    "mutagent/tools/prepare.py",
+    "mutagent/tools/selection.py",
+    "mutagent/tools/tasks.py"
+  ],
+  "allow_written_repairs": true,
+  "allow_card_proposals": true
+}

@@ -1,0 +1,37 @@
+{
+  "name": "RASH_HUMAN_Bandaru_2017",
+  "task": "fitness",
+  "source": "ProteinGym v1.3 (github.com/OATML-Markslab/ProteinGym), downloaded 2026-10-26. Rows are the single substitutions of cv_folds_singles_substitutions.zip, which is the row set the published supervised baselines were scored on; the assay file also carries multi-point variants and is not used. The table here is that file with the protein and chain written in by proteingym/pg_to_table.py, which copies the mutation, the label and the prescribed folds through unchanged. The structure is the AlphaFold model of the same release. Positions and wild-type residues were checked against it: 3134/3134 match. Originally a DeepSequence assay and one of the 34 datasets of TopFit (Nature Computational Science 2022); ProteinGym names it by first author where TopFit named it by senior author. Human HRAS; C-Raf binding together with GEF activity.",
+  "table": "data/external/ProteinGym/tables/RASH_HUMAN_Bandaru_2017.csv",
+  "header": true,
+  "delimiter": ",",
+  "columns": {
+    "protein": "protein",
+    "chain": "chain",
+    "mutation": "mutant",
+    "label": "DMS_score"
+  },
+  "numbering": "sequence",
+  "sequences_table": {
+    "path": "data/external/ProteinGym/tables/sequences.tsv",
+    "key": "key",
+    "sequence": "sequence"
+  },
+  "default_ph": "7.0",
+  "default_ph_note": "the assays are cellular, so the measurement has no buffer pH of its own; 7.0 stands in for the near-neutral intracellular pH that the structure-context features ask for. One run is one assay, so this is the same number on every row and carries no information the model could learn from -- it only keeps the SAAMBE exporter, which requires a number, from refusing the table.",
+  "label": {
+    "name": "fitness",
+    "type": "regression",
+    "note": "ProteinGym puts every assay on the same orientation: a higher score is a fitter variant."
+  },
+  "structures": {
+    "source": "local",
+    "dir": "data/external/ProteinGym/tables/structures"
+  },
+  "groups": {
+    "file": "data/external/ProteinGym/tables/RASH_HUMAN_Bandaru_2017_positions.tsv",
+    "keyed_by": "row_id",
+    "note": "165 mutated positions; a scan is one protein, so the unseen-protein scenario becomes an unseen-position one and the groups are positions, not chains."
+  },
+  "role": "train"
+}

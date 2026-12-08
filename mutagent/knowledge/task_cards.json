@@ -1,0 +1,50 @@
+{
+  "stability": {
+    "label": "change in unfolding free energy ddG (kcal/mol) caused by one amino-acid substitution; negative = destabilizing",
+    "physics": "packing and burial (hydrophobic effect, cavities), hydrogen bonds and salt bridges, electrostatics, backbone strain and secondary-structure propensity, conformational entropy (Pro/Gly), with buried sites usually affected most",
+    "label_type": "regression",
+    "antisymmetric": true,
+    "metric": "pearson",
+    "also_report": [
+      "rmse"
+    ],
+    "sign_check": "most single mutations destabilize: with negative = destabilizing the label mean is negative (S2648 -1.0, S461 -1.15, S96 -0.89)",
+    "status": "active"
+  },
+  "melting_temperature": {
+    "label": "Change in melting temperature, dTm = Tm(mutant) - Tm(wild type), in degrees Celsius, for a single amino-acid substitution under matched experimental conditions.",
+    "physics": "Mutations alter the temperature of thermal unfolding. This temperature shift depends on unfolding thermodynamics and experimental conditions, including pH; it is distinct from a change in unfolding free energy in kcal/mol.",
+    "label_type": "regression",
+    "antisymmetric": true,
+    "metric": "pearson",
+    "also_report": [
+      "rmse",
+      "mae",
+      "spearman"
+    ],
+    "sign_check": "Negative dTm means a lower mutant melting temperature (thermal destabilization); most single mutations are expected to have negative values (S4346 68%, S571 62%).",
+    "status": "active",
+    "drafted_by": "gpt-6.1-sol",
+    "approved_by": "human",
+    "approved": "2026-10-22",
+    "first_dataset": "S4346"
+  },
+  "fitness": {
+    "label": "Effect of one amino-acid substitution on what a deep mutational scan measures for a single protein. The readout differs by assay: growth or cross-species complementation of the host, a biochemical activity of the protein, or the protein's abundance in the cell. Every assay carries its own arbitrary scale and the values are not comparable between assays; within an assay ProteinGym orients the score so that a higher value is the fitter variant.",
+    "physics": "A substitution can cost fitness by destabilizing the fold, by displacing a residue the function needs (a catalytic or binding site), or by leaving the chain open to degradation. Buried, conserved and active-site positions are affected most, while surface positions away from any interface often tolerate substitution. Which mechanism dominates depends on what the assay reads out, so one protein scanned two ways need not rank its mutations alike.",
+    "label_type": "regression",
+    "antisymmetric": false,
+    "antisymmetric_why": "Fitness is a reading of an assay, not a difference of two free energies, so the reverse substitution's value is not the negative of the forward one and the rows must not be augmented with reversals.",
+    "metric": "spearman",
+    "also_report": [
+      "pearson",
+      "rmse"
+    ],
+    "sign_check": "The assay scales differ -- medians run from -0.77 to 3.65 over the twelve scans prepared here -- so no fixed sign applies, and the fit fraction is no check either (39% to 92%, median 66%). What must hold is that the variants ProteinGym marks unfit (DMS_score_bin 0) have a lower mean score than those it marks fit.",
+    "status": "active",
+    "drafted_by": "gpt-6.1-sol",
+    "first_dataset": "IF1_ECOLI_Kelsic_2016",
+    "approved_by": "human",
+    "approved": "2026-10-26"
+  }
+}

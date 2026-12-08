@@ -1,0 +1,4373 @@
+{
+  "threshold": 0.95,
+  "row_check_abs_r_volume": 1.0,
+  "families": {
+    "aaindex": {
+      "candidates": 646,
+      "kept": 491,
+      "existing": 33,
+      "within": 122,
+      "constant": 0,
+      "columns": [
+        {
+          "column": 0,
+          "status": "kept",
+          "max_r_existing": 0.4344,
+          "name": "AAindex1 #0"
+        },
+        {
+          "column": 1,
+          "status": "kept",
+          "max_r_existing": 0.7398,
+          "name": "AAindex1 #1"
+        },
+        {
+          "column": 2,
+          "status": "kept",
+          "max_r_existing": 0.667,
+          "name": "AAindex1 #2"
+        },
+        {
+          "column": 3,
+          "status": "within",
+          "match": "AAindex1 #2",
+          "r": 0.9543,
+          "name": "AAindex1 #3"
+        },
+        {
+          "column": 4,
+          "status": "kept",
+          "max_r_existing": 0.7701,
+          "name": "AAindex1 #4"
+        },
+        {
+          "column": 5,
+          "status": "kept",
+          "max_r_existing": 0.7006,
+          "name": "AAindex1 #5"
+        },
+        {
+          "column": 6,
+          "status": "kept",
+          "max_r_existing": 0.7497,
+          "name": "AAindex1 #6"
+        },
+        {
+          "column": 7,
+          "status": "kept",
+          "max_r_existing": 0.6638,
+          "name": "AAindex1 #7"
+        },
+        {
+          "column": 8,
+          "status": "existing",
+          "match": "aux[661] MT-WT volume",
+          "r": 0.9972,
+          "name": "AAindex1 #8"
+        },
+        {
+          "column": 9,
+          "status": "kept",
+          "max_r_existing": 0.8308,
+          "name": "AAindex1 #9"
+        },
+        {
+          "column": 10,
+          "status": "kept",
+          "max_r_existing": 0.8425,
+          "name": "AAindex1 #10"
+        },
+        {
+          "column": 11,
+          "status": "kept",
+          "max_r_existing": 0.7112,
+          "name": "AAindex1 #11"
+        },
+        {
+          "column": 12,
+          "status": "kept",
+          "max_r_existing": 0.6079,
+          "name": "AAindex1 #12"
+        },
+        {
+          "column": 13,
+          "status": "kept",
+          "max_r_existing": 0.7105,
+          "name": "AAindex1 #13"
+        },
+        {
+          "column": 14,
+          "status": "kept",
+          "max_r_existing": 0.7095,
+          "name": "AAindex1 #14"
+        },
+        {
+          "column": 15,
+          "status": "kept",
+          "max_r_existing": 0.4191,
+          "name": "AAindex1 #15"
+        },
+        {
+          "column": 16,
+          "status": "kept",
+          "max_r_existing": 0.5345,
+          "name": "AAindex1 #16"
+        },
+        {
+          "column": 17,
+          "status": "kept",
+          "max_r_existing": 0.4879,
+          "name": "AAindex1 #17"
+        },
+        {
+          "column": 18,
+          "status": "kept",
+          "max_r_existing": 0.6366,
+          "name": "AAindex1 #18"
+        },
+        {
+          "column": 19,
+          "status": "kept",
+          "max_r_existing": 0.4838,
+          "name": "AAindex1 #19"
+        },
+        {
+          "column": 20,
+          "status": "kept",
+          "max_r_existing": 0.726,
+          "name": "AAindex1 #20"
+        },
+        {
+          "column": 21,
+          "status": "existing",
+          "match": "aux[661] MT-WT volume",
+          "r": 0.9677,
+          "name": "AAindex1 #21"
+        },
+        {
+          "column": 22,
+          "status": "kept",
+          "max_r_existing": 0.4495,
+          "name": "AAindex1 #22"
+        },
+        {
+          "column": 23,
+          "status": "kept",
+          "max_r_existing": 0.7869,
+          "name": "AAindex1 #23"
+        },
+        {
+          "column": 24,
+          "status": "kept",
+          "max_r_existing": 0.3194,
+          "name": "AAindex1 #24"
+        },
+        {
+          "column": 25,
+          "status": "kept",
+          "max_r_existing": 0.5761,
+          "name": "AAindex1 #25"
+        },
+        {
+          "column": 26,
+          "status": "kept",
+          "max_r_existing": 0.6733,
+          "name": "AAindex1 #26"
+        },
+        {
+          "column": 27,
+          "status": "kept",
+          "max_r_existing": 0.7713,
+          "name": "AAindex1 #27"
+        },
+        {
+          "column": 28,
+          "status": "existing",
+          "match": "aux[664] MT-WT weight",
+          "r": 0.9544,
+          "name": "AAindex1 #28"
+        },
+        {
+          "column": 29,
+          "status": "kept",
+          "max_r_existing": 0.6011,
+          "name": "AAindex1 #29"
+        },
+        {
+          "column": 30,
+          "status": "kept",
+          "max_r_existing": 0.6969,
+          "name": "AAindex1 #30"
+        },
+        {
+          "column": 31,
+          "status": "existing",
+          "match": "aux[661] MT-WT volume",
+          "r": 0.987,
+          "name": "AAindex1 #31"
+        },
+        {
+          "column": 32,
+          "status": "existing",
+          "match": "aux[663] MT-WT area",
+          "r": 1.0,
+          "name": "AAindex1 #32"
+        },
+        {
+          "column": 33,
+          "status": "kept",
+          "max_r_existing": 0.7986,
+          "name": "AAindex1 #33"
+        },
+        {
+          "column": 34,
+          "status": "kept",
+          "max_r_existing": 0.943,
+          "name": "AAindex1 #34"
+        },
+        {
+          "column": 35,
+          "status": "kept",
+          "max_r_existing": 0.8484,
+          "name": "AAindex1 #35"
+        },
+        {
+          "column": 36,
+          "status": "within",
+          "match": "AAindex1 #23",
+          "r": 0.9634,
+          "name": "AAindex1 #36"
+        },
+        {
+          "column": 37,
+          "status": "within",
+          "match": "AAindex1 #18",
+          "r": 0.9565,
+          "name": "AAindex1 #37"
+        },
+        {
+          "column": 38,
+          "status": "kept",
+          "max_r_existing": 0.6182,
+          "name": "AAindex1 #38"
+        },
+        {
+          "column": 39,
+          "status": "kept",
+          "max_r_existing": 0.7616,
+          "name": "AAindex1 #39"
+        },
+        {
+          "column": 40,
+          "status": "kept",
+          "max_r_existing": 0.8077,
+          "name": "AAindex1 #40"
+        },
+        {
+          "column": 41,
+          "status": "kept",
+          "max_r_existing": 0.5776,
+          "name": "AAindex1 #41"
+        },
+        {
+          "column": 42,
+          "status": "kept",
+          "max_r_existing": 0.5675,
+          "name": "AAindex1 #42"
+        },
+        {
+          "column": 43,
+          "status": "kept",
+          "max_r_existing": 0.612,
+          "name": "AAindex1 #43"
+        },
+        {
+          "column": 44,
+          "status": "kept",
+          "max_r_existing": 0.5744,
+          "name": "AAindex1 #44"
+        },
+        {
+          "column": 45,
+          "status": "kept",
+          "max_r_existing": 0.5565,
+          "name": "AAindex1 #45"
+        },
+        {
+          "column": 46,
+          "status": "kept",
+          "max_r_existing": 0.7458,
+          "name": "AAindex1 #46"
+        },
+        {
+          "column": 47,
+          "status": "kept",
+          "max_r_existing": 0.597,
+          "name": "AAindex1 #47"
+        },
+        {
+          "column": 48,
+          "status": "kept",
+          "max_r_existing": 0.6403,
+          "name": "AAindex1 #48"
+        },
+        {
+          "column": 49,
+          "status": "kept",
+          "max_r_existing": 0.6179,
+          "name": "AAindex1 #49"
+        },
+        {
+          "column": 50,
+          "status": "kept",
+          "max_r_existing": 0.6789,
+          "name": "AAindex1 #50"
+        },
+        {
+          "column": 51,
+          "status": "kept",
+          "max_r_existing": 0.7305,
+          "name": "AAindex1 #51"
+        },
+        {
+          "column": 52,
+          "status": "within",
+          "match": "AAindex1 #39",
+          "r": 0.9928,
+          "name": "AAindex1 #52"
+        },
+        {
+          "column": 53,
+          "status": "kept",
+          "max_r_existing": 0.6769,
+          "name": "AAindex1 #53"
+        },
+        {
+          "column": 54,
+          "status": "kept",
+          "max_r_existing": 0.7496,
+          "name": "AAindex1 #54"
+        },
+        {
+          "column": 55,
+          "status": "kept",
+          "max_r_existing": 0.8018,
+          "name": "AAindex1 #55"
+        },
+        {
+          "column": 56,
+          "status": "kept",
+          "max_r_existing": 0.8314,
+          "name": "AAindex1 #56"
+        },
+        {
+          "column": 57,
+          "status": "within",
+          "match": "AAindex1 #56",
+          "r": 0.9703,
+          "name": "AAindex1 #57"
+        },
+        {
+          "column": 58,
+          "status": "kept",
+          "max_r_existing": 0.693,
+          "name": "AAindex1 #58"
+        },
+        {
+          "column": 59,
+          "status": "kept",
+          "max_r_existing": 0.508,
+          "name": "AAindex1 #59"
+        },
+        {
+          "column": 60,
+          "status": "kept",
+          "max_r_existing": 0.6477,
+          "name": "AAindex1 #60"
+        },
+        {
+          "column": 61,
+          "status": "kept",
+          "max_r_existing": 0.6537,
+          "name": "AAindex1 #61"
+        },
+        {
+          "column": 62,
+          "status": "kept",
+          "max_r_existing": 0.9316,
+          "name": "AAindex1 #62"
+        },
+        {
+          "column": 63,
+          "status": "kept",
+          "max_r_existing": 0.7881,
+          "name": "AAindex1 #63"
+        },
+        {
+          "column": 64,
+          "status": "kept",
+          "max_r_existing": 0.5374,
+          "name": "AAindex1 #64"
+        },
+        {
+          "column": 65,
+          "status": "kept",
+          "max_r_existing": 0.8062,
+          "name": "AAindex1 #65"
+        },
+        {
+          "column": 66,
+          "status": "kept",
+          "max_r_existing": 0.8808,
+          "name": "AAindex1 #66"
+        },
+        {
+          "column": 67,
+          "status": "kept",
+          "max_r_existing": 0.8957,
+          "name": "AAindex1 #67"
+        },
+        {
+          "column": 68,
+          "status": "kept",
+          "max_r_existing": 0.8235,
+          "name": "AAindex1 #68"
+        },
+        {
+          "column": 69,
+          "status": "kept",
+          "max_r_existing": 0.7926,
+          "name": "AAindex1 #69"
+        },
+        {
+          "column": 70,
+          "status": "kept",
+          "max_r_existing": 0.8818,
+          "name": "AAindex1 #70"
+        },
+        {
+          "column": 71,
+          "status": "existing",
+          "match": "aux[664] MT-WT weight",
+          "r": 1.0,
+          "name": "AAindex1 #71"
+        },
+        {
+          "column": 72,
+          "status": "kept",
+          "max_r_existing": 0.6306,
+          "name": "AAindex1 #72"
+        },
+        {
+          "column": 73,
+          "status": "kept",
+          "max_r_existing": 0.4302,
+          "name": "AAindex1 #73"
+        },
+        {
+          "column": 74,
+          "status": "kept",
+          "max_r_existing": 0.732,
+          "name": "AAindex1 #74"
+        },
+        {
+          "column": 75,
+          "status": "kept",
+          "max_r_existing": 0.6761,
+          "name": "AAindex1 #75"
+        },
+        {
+          "column": 76,
+          "status": "kept",
+          "max_r_existing": 0.8249,
+          "name": "AAindex1 #76"
+        },
+        {
+          "column": 77,
+          "status": "kept",
+          "max_r_existing": 0.7461,
+          "name": "AAindex1 #77"
+        },
+        {
+          "column": 78,
+          "status": "kept",
+          "max_r_existing": 0.7715,
+          "name": "AAindex1 #78"
+        },
+        {
+          "column": 79,
+          "status": "existing",
+          "match": "aux[663] MT-WT area",
+          "r": 0.9806,
+          "name": "AAindex1 #79"
+        },
+        {
+          "column": 80,
+          "status": "kept",
+          "max_r_existing": 0.8695,
+          "name": "AAindex1 #80"
+        },
+        {
+          "column": 81,
+          "status": "kept",
+          "max_r_existing": 0.7098,
+          "name": "AAindex1 #81"
+        },
+        {
+          "column": 82,
+          "status": "kept",
+          "max_r_existing": 0.9258,
+          "name": "AAindex1 #82"
+        },
+        {
+          "column": 83,
+          "status": "kept",
+          "max_r_existing": 0.6184,
+          "name": "AAindex1 #83"
+        },
+        {
+          "column": 84,
+          "status": "kept",
+          "max_r_existing": 0.6807,
+          "name": "AAindex1 #84"
+        },
+        {
+          "column": 85,
+          "status": "kept",
+          "max_r_existing": 0.8551,
+          "name": "AAindex1 #85"
+        },
+        {
+          "column": 86,
+          "status": "kept",
+          "max_r_existing": 0.9334,
+          "name": "AAindex1 #86"
+        },
+        {
+          "column": 87,
+          "status": "existing",
+          "match": "aux[658] MT-WT residue group",
+          "r": 1.0,
+          "name": "AAindex1 #87"
+        },
+        {
+          "column": 88,
+          "status": "existing",
+          "match": "aux[659] MT-WT residue group",
+          "r": 1.0,
+          "name": "AAindex1 #88"
+        },
+        {
+          "column": 89,
+          "status": "kept",
+          "max_r_existing": 0.6529,
+          "name": "AAindex1 #89"
+        },
+        {
+          "column": 90,
+          "status": "kept",
+          "max_r_existing": 0.655,
+          "name": "AAindex1 #90"
+        },
+        {
+          "column": 91,
+          "status": "kept",
+          "max_r_existing": 0.8207,
+          "name": "AAindex1 #91"
+        },
+        {
+          "column": 92,
+          "status": "kept",
+          "max_r_existing": 0.8751,
+          "name": "AAindex1 #92"
+        },
+        {
+          "column": 93,
+          "status": "kept",
+          "max_r_existing": 0.7384,
+          "name": "AAindex1 #93"
+        },
+        {
+          "column": 94,
+          "status": "kept",
+          "max_r_existing": 0.7849,
+          "name": "AAindex1 #94"
+        },
+        {
+          "column": 95,
+          "status": "kept",
+          "max_r_existing": 0.8643,
+          "name": "AAindex1 #95"
+        },
+        {
+          "column": 96,
+          "status": "kept",
+          "max_r_existing": 0.5382,
+          "name": "AAindex1 #96"
+        },
+        {
+          "column": 97,
+          "status": "kept",
+          "max_r_existing": 0.4131,
+          "name": "AAindex1 #97"
+        },
+        {
+          "column": 98,
+          "status": "kept",
+          "max_r_existing": 0.3371,
+          "name": "AAindex1 #98"
+        },
+        {
+          "column": 99,
+          "status": "kept",
+          "max_r_existing": 0.5105,
+          "name": "AAindex1 #99"
+        },
+        {
+          "column": 100,
+          "status": "kept",
+          "max_r_existing": 0.5442,
+          "name": "AAindex1 #100"
+        },
+        {
+          "column": 101,
+          "status": "kept",
+          "max_r_existing": 0.6516,
+          "name": "AAindex1 #101"
+        },
+        {
+          "column": 102,
+          "status": "kept",
+          "max_r_existing": 0.6786,
+          "name": "AAindex1 #102"
+        },
+        {
+          "column": 103,
+          "status": "kept",
+          "max_r_existing": 0.6607,
+          "name": "AAindex1 #103"
+        },
+        {
+          "column": 104,
+          "status": "within",
+          "match": "AAindex1 #97",
+          "r": 0.9876,
+          "name": "AAindex1 #104"
+        },
+        {
+          "column": 105,
+          "status": "kept",
+          "max_r_existing": 0.7042,
+          "name": "AAindex1 #105"
+        },
+        {
+          "column": 106,
+          "status": "within",
+          "match": "AAindex1 #103",
+          "r": 0.9617,
+          "name": "AAindex1 #106"
+        },
+        {
+          "column": 107,
+          "status": "kept",
+          "max_r_existing": 0.739,
+          "name": "AAindex1 #107"
+        },
+        {
+          "column": 108,
+          "status": "existing",
+          "match": "aux[661] MT-WT volume",
+          "r": 0.9975,
+          "name": "AAindex1 #108"
+        },
+        {
+          "column": 109,
+          "status": "kept",
+          "max_r_existing": 0.7674,
+          "name": "AAindex1 #109"
+        },
+        {
+          "column": 110,
+          "status": "kept",
+          "max_r_existing": 0.8547,
+          "name": "AAindex1 #110"
+        },
+        {
+          "column": 111,
+          "status": "existing",
+          "match": "aux[661] MT-WT volume",
+          "r": 0.9985,
+          "name": "AAindex1 #111"
+        },
+        {
+          "column": 112,
+          "status": "kept",
+          "max_r_existing": 0.8026,
+          "name": "AAindex1 #112"
+        },
+        {
+          "column": 113,
+          "status": "kept",
+          "max_r_existing": 0.7986,
+          "name": "AAindex1 #113"
+        },
+        {
+          "column": 114,
+          "status": "kept",
+          "max_r_existing": 0.7525,
+          "name": "AAindex1 #114"
+        },
+        {
+          "column": 115,
+          "status": "kept",
+          "max_r_existing": 0.7436,
+          "name": "AAindex1 #115"
+        },
+        {
+          "column": 116,
+          "status": "kept",
+          "max_r_existing": 0.8719,
+          "name": "AAindex1 #116"
+        },
+        {
+          "column": 117,
+          "status": "kept",
+          "max_r_existing": 0.8427,
+          "name": "AAindex1 #117"
+        },
+        {
+          "column": 118,
+          "status": "kept",
+          "max_r_existing": 0.5922,
+          "name": "AAindex1 #118"
+        },
+        {
+          "column": 119,
+          "status": "kept",
+          "max_r_existing": 0.4961,
+          "name": "AAindex1 #119"
+        },
+        {
+          "column": 120,
+          "status": "kept",
+          "max_r_existing": 0.6734,
+          "name": "AAindex1 #120"
+        },
+        {
+          "column": 121,
+          "status": "kept",
+          "max_r_existing": 0.5596,
+          "name": "AAindex1 #121"
+        },
+        {
+          "column": 122,
+          "status": "within",
+          "match": "AAindex1 #50",
+          "r": 0.9512,
+          "name": "AAindex1 #122"
+        },
+        {
+          "column": 123,
+          "status": "kept",
+          "max_r_existing": 0.6866,
+          "name": "AAindex1 #123"
+        },
+        {
+          "column": 124,
+          "status": "kept",
+          "max_r_existing": 0.5559,
+          "name": "AAindex1 #124"
+        },
+        {
+          "column": 125,
+          "status": "kept",
+          "max_r_existing": 0.7673,
+          "name": "AAindex1 #125"
+        },
+        {
+          "column": 126,
+          "status": "within",
+          "match": "AAindex1 #33",
+          "r": 0.9689,
+          "name": "AAindex1 #126"
+        },
+        {
+          "column": 127,
+          "status": "kept",
+          "max_r_existing": 0.913,
+          "name": "AAindex1 #127"
+        },
+        {
+          "column": 128,
+          "status": "within",
+          "match": "AAindex1 #33",
+          "r": 0.9553,
+          "name": "AAindex1 #128"
+        },
+        {
+          "column": 129,
+          "status": "kept",
+          "max_r_existing": 0.8653,
+          "name": "AAindex1 #129"
+        },
+        {
+          "column": 130,
+          "status": "within",
+          "match": "AAindex1 #33",
+          "r": 0.9643,
+          "name": "AAindex1 #130"
+        },
+        {
+          "column": 131,
+          "status": "within",
+          "match": "AAindex1 #1",
+          "r": 1.0,
+          "name": "AAindex1 #131"
+        },
+        {
+          "column": 132,
+          "status": "kept",
+          "max_r_existing": 0.6684,
+          "name": "AAindex1 #132"
+        },
+        {
+          "column": 133,
+          "status": "kept",
+          "max_r_existing": 0.6444,
+          "name": "AAindex1 #133"
+        },
+        {
+          "column": 134,
+          "status": "kept",
+          "max_r_existing": 0.6154,
+          "name": "AAindex1 #134"
+        },
+        {
+          "column": 135,
+          "status": "within",
+          "match": "AAindex1 #63",
+          "r": 0.9829,
+          "name": "AAindex1 #135"
+        },
+        {
+          "column": 136,
+          "status": "within",
+          "match": "AAindex1 #63",
+          "r": 0.9845,
+          "name": "AAindex1 #136"
+        },
+        {
+          "column": 137,
+          "status": "within",
+          "match": "AAindex1 #118",
+          "r": 0.9766,
+          "name": "AAindex1 #137"
+        },
+        {
+          "column": 138,
+          "status": "within",
+          "match": "AAindex1 #102",
+          "r": 0.9511,
+          "name": "AAindex1 #138"
+        },
+        {
+          "column": 139,
+          "status": "kept",
+          "max_r_existing": 0.6281,
+          "name": "AAindex1 #139"
+        },
+        {
+          "column": 140,
+          "status": "kept",
+          "max_r_existing": 0.7193,
+          "name": "AAindex1 #140"
+        },
+        {
+          "column": 141,
+          "status": "kept",
+          "max_r_existing": 0.6321,
+          "name": "AAindex1 #141"
+        },
+        {
+          "column": 142,
+          "status": "kept",
+          "max_r_existing": 0.7588,
+          "name": "AAindex1 #142"
+        },
+        {
+          "column": 143,
+          "status": "kept",
+          "max_r_existing": 0.4767,
+          "name": "AAindex1 #143"
+        },
+        {
+          "column": 144,
+          "status": "kept",
+          "max_r_existing": 0.5475,
+          "name": "AAindex1 #144"
+        },
+        {
+          "column": 145,
+          "status": "existing",
+          "match": "aux[502] MT-WT charge sums",
+          "r": 0.9607,
+          "name": "AAindex1 #145"
+        },
+        {
+          "column": 146,
+          "status": "kept",
+          "max_r_existing": 0.638,
+          "name": "AAindex1 #146"
+        },
+        {
+          "column": 147,
+          "status": "kept",
+          "max_r_existing": 0.804,
+          "name": "AAindex1 #147"
+        },
+        {
+          "column": 148,
+          "status": "kept",
+          "max_r_existing": 0.6582,
+          "name": "AAindex1 #148"
+        },
+        {
+          "column": 149,
+          "status": "existing",
+          "match": "aux[661] MT-WT volume",
+          "r": 0.9935,
+          "name": "AAindex1 #149"
+        },
+        {
+          "column": 150,
+          "status": "existing",
+          "match": "aux[662] MT-WT hydropathy",
+          "r": 1.0,
+          "name": "AAindex1 #150"
+        },
+        {
+          "column": 151,
+          "status": "kept",
+          "max_r_existing": 0.6719,
+          "name": "AAindex1 #151"
+        },
+        {
+          "column": 152,
+          "status": "within",
+          "match": "AAindex1 #114",
+          "r": 0.9965,
+          "name": "AAindex1 #152"
+        },
+        {
+          "column": 153,
+          "status": "existing",
+          "match": "aux[663] MT-WT area",
+          "r": 0.9756,
+          "name": "AAindex1 #153"
+        },
+        {
+          "column": 154,
+          "status": "kept",
+          "max_r_existing": 0.8871,
+          "name": "AAindex1 #154"
+        },
+        {
+          "column": 155,
+          "status": "kept",
+          "max_r_existing": 0.8341,
+          "name": "AAindex1 #155"
+        },
+        {
+          "column": 156,
+          "status": "existing",
+          "match": "aux[663] MT-WT area",
+          "r": 0.9659,
+          "name": "AAindex1 #156"
+        },
+        {
+          "column": 157,
+          "status": "kept",
+          "max_r_existing": 0.9099,
+          "name": "AAindex1 #157"
+        },
+        {
+          "column": 158,
+          "status": "kept",
+          "max_r_existing": 0.9378,
+          "name": "AAindex1 #158"
+        },
+        {
+          "column": 159,
+          "status": "kept",
+          "max_r_existing": 0.5623,
+          "name": "AAindex1 #159"
+        },
+        {
+          "column": 160,
+          "status": "kept",
+          "max_r_existing": 0.565,
+          "name": "AAindex1 #160"
+        },
+        {
+          "column": 161,
+          "status": "within",
+          "match": "AAindex1 #120",
+          "r": 0.9674,
+          "name": "AAindex1 #161"
+        },
+        {
+          "column": 162,
+          "status": "within",
+          "match": "AAindex1 #159",
+          "r": 0.9763,
+          "name": "AAindex1 #162"
+        },
+        {
+          "column": 163,
+          "status": "kept",
+          "max_r_existing": 0.5323,
+          "name": "AAindex1 #163"
+        },
+        {
+          "column": 164,
+          "status": "within",
+          "match": "AAindex1 #120",
+          "r": 0.9609,
+          "name": "AAindex1 #164"
+        },
+        {
+          "column": 165,
+          "status": "kept",
+          "max_r_existing": 0.4967,
+          "name": "AAindex1 #165"
+        },
+        {
+          "column": 166,
+          "status": "kept",
+          "max_r_existing": 0.652,
+          "name": "AAindex1 #166"
+        },
+        {
+          "column": 167,
+          "status": "kept",
+          "max_r_existing": 0.7618,
+          "name": "AAindex1 #167"
+        },
+        {
+          "column": 168,
+          "status": "kept",
+          "max_r_existing": 0.6101,
+          "name": "AAindex1 #168"
+        },
+        {
+          "column": 169,
+          "status": "kept",
+          "max_r_existing": 0.8553,
+          "name": "AAindex1 #169"
+        },
+        {
+          "column": 170,
+          "status": "within",
+          "match": "AAindex1 #118",
+          "r": 0.9872,
+          "name": "AAindex1 #170"
+        },
+        {
+          "column": 171,
+          "status": "kept",
+          "max_r_existing": 0.5349,
+          "name": "AAindex1 #171"
+        },
+        {
+          "column": 172,
+          "status": "kept",
+          "max_r_existing": 0.5342,
+          "name": "AAindex1 #172"
+        },
+        {
+          "column": 173,
+          "status": "within",
+          "match": "AAindex1 #125",
+          "r": 0.9719,
+          "name": "AAindex1 #173"
+        },
+        {
+          "column": 174,
+          "status": "kept",
+          "max_r_existing": 0.7919,
+          "name": "AAindex1 #174"
+        },
+        {
+          "column": 175,
+          "status": "kept",
+          "max_r_existing": 0.5873,
+          "name": "AAindex1 #175"
+        },
+        {
+          "column": 176,
+          "status": "kept",
+          "max_r_existing": 0.8941,
+          "name": "AAindex1 #176"
+        },
+        {
+          "column": 177,
+          "status": "kept",
+          "max_r_existing": 0.7209,
+          "name": "AAindex1 #177"
+        },
+        {
+          "column": 178,
+          "status": "kept",
+          "max_r_existing": 0.7354,
+          "name": "AAindex1 #178"
+        },
+        {
+          "column": 179,
+          "status": "kept",
+          "max_r_existing": 0.6841,
+          "name": "AAindex1 #179"
+        },
+        {
+          "column": 180,
+          "status": "within",
+          "match": "AAindex1 #179",
+          "r": 0.9832,
+          "name": "AAindex1 #180"
+        },
+        {
+          "column": 181,
+          "status": "kept",
+          "max_r_existing": 0.808,
+          "name": "AAindex1 #181"
+        },
+        {
+          "column": 182,
+          "status": "within",
+          "match": "AAindex1 #9",
+          "r": 0.954,
+          "name": "AAindex1 #182"
+        },
+        {
+          "column": 183,
+          "status": "kept",
+          "max_r_existing": 0.798,
+          "name": "AAindex1 #183"
+        },
+        {
+          "column": 184,
+          "status": "within",
+          "match": "AAindex1 #9",
+          "r": 0.9625,
+          "name": "AAindex1 #184"
+        },
+        {
+          "column": 185,
+          "status": "kept",
+          "max_r_existing": 0.4609,
+          "name": "AAindex1 #185"
+        },
+        {
+          "column": 186,
+          "status": "kept",
+          "max_r_existing": 0.6929,
+          "name": "AAindex1 #186"
+        },
+        {
+          "column": 187,
+          "status": "kept",
+          "max_r_existing": 0.5553,
+          "name": "AAindex1 #187"
+        },
+        {
+          "column": 188,
+          "status": "within",
+          "match": "AAindex1 #133",
+          "r": 0.9904,
+          "name": "AAindex1 #188"
+        },
+        {
+          "column": 189,
+          "status": "kept",
+          "max_r_existing": 0.6572,
+          "name": "AAindex1 #189"
+        },
+        {
+          "column": 190,
+          "status": "kept",
+          "max_r_existing": 0.4678,
+          "name": "AAindex1 #190"
+        },
+        {
+          "column": 191,
+          "status": "kept",
+          "max_r_existing": 0.4648,
+          "name": "AAindex1 #191"
+        },
+        {
+          "column": 192,
+          "status": "within",
+          "match": "AAindex1 #190",
+          "r": 0.9926,
+          "name": "AAindex1 #192"
+        },
+        {
+          "column": 193,
+          "status": "within",
+          "match": "AAindex1 #191",
+          "r": 0.9855,
+          "name": "AAindex1 #193"
+        },
+        {
+          "column": 194,
+          "status": "kept",
+          "max_r_existing": 0.4856,
+          "name": "AAindex1 #194"
+        },
+        {
+          "column": 195,
+          "status": "kept",
+          "max_r_existing": 0.4739,
+          "name": "AAindex1 #195"
+        },
+        {
+          "column": 196,
+          "status": "kept",
+          "max_r_existing": 0.6552,
+          "name": "AAindex1 #196"
+        },
+        {
+          "column": 197,
+          "status": "kept",
+          "max_r_existing": 0.7322,
+          "name": "AAindex1 #197"
+        },
+        {
+          "column": 198,
+          "status": "kept",
+          "max_r_existing": 0.8371,
+          "name": "AAindex1 #198"
+        },
+        {
+          "column": 199,
+          "status": "within",
+          "match": "AAindex1 #190",
+          "r": 0.9756,
+          "name": "AAindex1 #199"
+        },
+        {
+          "column": 200,
+          "status": "kept",
+          "max_r_existing": 0.6324,
+          "name": "AAindex1 #200"
+        },
+        {
+          "column": 201,
+          "status": "kept",
+          "max_r_existing": 0.5669,
+          "name": "AAindex1 #201"
+        },
+        {
+          "column": 202,
+          "status": "kept",
+          "max_r_existing": 0.6238,
+          "name": "AAindex1 #202"
+        },
+        {
+          "column": 203,
+          "status": "kept",
+          "max_r_existing": 0.4541,
+          "name": "AAindex1 #203"
+        },
+        {
+          "column": 204,
+          "status": "kept",
+          "max_r_existing": 0.4276,
+          "name": "AAindex1 #204"
+        },
+        {
+          "column": 205,
+          "status": "kept",
+          "max_r_existing": 0.8083,
+          "name": "AAindex1 #205"
+        },
+        {
+          "column": 206,
+          "status": "kept",
+          "max_r_existing": 0.4714,
+          "name": "AAindex1 #206"
+        },
+        {
+          "column": 207,
+          "status": "kept",
+          "max_r_existing": 0.4739,
+          "name": "AAindex1 #207"
+        },
+        {
+          "column": 208,
+          "status": "within",
+          "match": "AAindex1 #198",
+          "r": 0.9628,
+          "name": "AAindex1 #208"
+        },
+        {
+          "column": 209,
+          "status": "kept",
+          "max_r_existing": 0.8161,
+          "name": "AAindex1 #209"
+        },
+        {
+          "column": 210,
+          "status": "within",
+          "match": "AAindex1 #9",
+          "r": 0.9733,
+          "name": "AAindex1 #210"
+        },
+        {
+          "column": 211,
+          "status": "kept",
+          "max_r_existing": 0.7556,
+          "name": "AAindex1 #211"
+        },
+        {
+          "column": 212,
+          "status": "within",
+          "match": "AAindex1 #127",
+          "r": 0.9588,
+          "name": "AAindex1 #212"
+        },
+        {
+          "column": 213,
+          "status": "kept",
+          "max_r_existing": 0.8552,
+          "name": "AAindex1 #213"
+        },
+        {
+          "column": 214,
+          "status": "kept",
+          "max_r_existing": 0.7068,
+          "name": "AAindex1 #214"
+        },
+        {
+          "column": 215,
+          "status": "existing",
+          "match": "aux[532] MT-WT FRI",
+          "r": 0.9536,
+          "name": "AAindex1 #215"
+        },
+        {
+          "column": 216,
+          "status": "kept",
+          "max_r_existing": 0.9435,
+          "name": "AAindex1 #216"
+        },
+        {
+          "column": 217,
+          "status": "kept",
+          "max_r_existing": 0.6725,
+          "name": "AAindex1 #217"
+        },
+        {
+          "column": 218,
+          "status": "kept",
+          "max_r_existing": 0.6295,
+          "name": "AAindex1 #218"
+        },
+        {
+          "column": 219,
+          "status": "kept",
+          "max_r_existing": 0.5724,
+          "name": "AAindex1 #219"
+        },
+        {
+          "column": 220,
+          "status": "kept",
+          "max_r_existing": 0.6769,
+          "name": "AAindex1 #220"
+        },
+        {
+          "column": 221,
+          "status": "kept",
+          "max_r_existing": 0.5205,
+          "name": "AAindex1 #221"
+        },
+        {
+          "column": 222,
+          "status": "within",
+          "match": "AAindex1 #159",
+          "r": 0.9623,
+          "name": "AAindex1 #222"
+        },
+        {
+          "column": 223,
+          "status": "within",
+          "match": "AAindex1 #118",
+          "r": 0.97,
+          "name": "AAindex1 #223"
+        },
+        {
+          "column": 224,
+          "status": "within",
+          "match": "AAindex1 #163",
+          "r": 0.9784,
+          "name": "AAindex1 #224"
+        },
+        {
+          "column": 225,
+          "status": "within",
+          "match": "AAindex1 #38",
+          "r": 0.9708,
+          "name": "AAindex1 #225"
+        },
+        {
+          "column": 226,
+          "status": "kept",
+          "max_r_existing": 0.5802,
+          "name": "AAindex1 #226"
+        },
+        {
+          "column": 227,
+          "status": "within",
+          "match": "AAindex1 #23",
+          "r": 0.9585,
+          "name": "AAindex1 #227"
+        },
+        {
+          "column": 228,
+          "status": "kept",
+          "max_r_existing": 0.322,
+          "name": "AAindex1 #228"
+        },
+        {
+          "column": 229,
+          "status": "kept",
+          "max_r_existing": 0.5311,
+          "name": "AAindex1 #229"
+        },
+        {
+          "column": 230,
+          "status": "kept",
+          "max_r_existing": 0.5179,
+          "name": "AAindex1 #230"
+        },
+        {
+          "column": 231,
+          "status": "kept",
+          "max_r_existing": 0.4667,
+          "name": "AAindex1 #231"
+        },
+        {
+          "column": 232,
+          "status": "kept",
+          "max_r_existing": 0.5224,
+          "name": "AAindex1 #232"
+        },
+        {
+          "column": 233,
+          "status": "kept",
+          "max_r_existing": 0.6019,
+          "name": "AAindex1 #233"
+        },
+        {
+          "column": 234,
+          "status": "kept",
+          "max_r_existing": 0.474,
+          "name": "AAindex1 #234"
+        },
+        {
+          "column": 235,
+          "status": "kept",
+          "max_r_existing": 0.6078,
+          "name": "AAindex1 #235"
+        },
+        {
+          "column": 236,
+          "status": "kept",
+          "max_r_existing": 0.492,
+          "name": "AAindex1 #236"
+        },
+        {
+          "column": 237,
+          "status": "kept",
+          "max_r_existing": 0.4407,
+          "name": "AAindex1 #237"
+        },
+        {
+          "column": 238,
+          "status": "kept",
+          "max_r_existing": 0.7711,
+          "name": "AAindex1 #238"
+        },
+        {
+          "column": 239,
+          "status": "within",
+          "match": "AAindex1 #238",
+          "r": 0.954,
+          "name": "AAindex1 #239"
+        },
+        {
+          "column": 240,
+          "status": "within",
+          "match": "AAindex1 #169",
+          "r": 0.9665,
+          "name": "AAindex1 #240"
+        },
+        {
+          "column": 241,
+          "status": "within",
+          "match": "AAindex1 #209",
+          "r": 0.9527,
+          "name": "AAindex1 #241"
+        },
+        {
+          "column": 242,
+          "status": "kept",
+          "max_r_existing": 0.8233,
+          "name": "AAindex1 #242"
+        },
+        {
+          "column": 243,
+          "status": "kept",
+          "max_r_existing": 0.7033,
+          "name": "AAindex1 #243"
+        },
+        {
+          "column": 244,
+          "status": "kept",
+          "max_r_existing": 0.5823,
+          "name": "AAindex1 #244"
+        },
+        {
+          "column": 245,
+          "status": "kept",
+          "max_r_existing": 0.5842,
+          "name": "AAindex1 #245"
+        },
+        {
+          "column": 246,
+          "status": "kept",
+          "max_r_existing": 0.7955,
+          "name": "AAindex1 #246"
+        },
+        {
+          "column": 247,
+          "status": "within",
+          "match": "AAindex1 #209",
+          "r": 0.9682,
+          "name": "AAindex1 #247"
+        },
+        {
+          "column": 248,
+          "status": "kept",
+          "max_r_existing": 0.455,
+          "name": "AAindex1 #248"
+        },
+        {
+          "column": 249,
+          "status": "kept",
+          "max_r_existing": 0.8217,
+          "name": "AAindex1 #249"
+        },
+        {
+          "column": 250,
+          "status": "kept",
+          "max_r_existing": 0.6081,
+          "name": "AAindex1 #250"
+        },
+        {
+          "column": 251,
+          "status": "kept",
+          "max_r_existing": 0.8193,
+          "name": "AAindex1 #251"
+        },
+        {
+          "column": 252,
+          "status": "within",
+          "match": "AAindex1 #159",
+          "r": 1.0,
+          "name": "AAindex1 #252"
+        },
+        {
+          "column": 253,
+          "status": "within",
+          "match": "AAindex1 #160",
+          "r": 1.0,
+          "name": "AAindex1 #253"
+        },
+        {
+          "column": 254,
+          "status": "within",
+          "match": "AAindex1 #120",
+          "r": 0.9676,
+          "name": "AAindex1 #254"
+        },
+        {
+          "column": 255,
+          "status": "kept",
+          "max_r_existing": 0.73,
+          "name": "AAindex1 #255"
+        },
+        {
+          "column": 256,
+          "status": "kept",
+          "max_r_existing": 0.6708,
+          "name": "AAindex1 #256"
+        },
+        {
+          "column": 257,
+          "status": "kept",
+          "max_r_existing": 0.4961,
+          "name": "AAindex1 #257"
+        },
+        {
+          "column": 258,
+          "status": "kept",
+          "max_r_existing": 0.6171,
+          "name": "AAindex1 #258"
+        },
+        {
+          "column": 259,
+          "status": "kept",
+          "max_r_existing": 0.4975,
+          "name": "AAindex1 #259"
+        },
+        {
+          "column": 260,
+          "status": "kept",
+          "max_r_existing": 0.6604,
+          "name": "AAindex1 #260"
+        },
+        {
+          "column": 261,
+          "status": "kept",
+          "max_r_existing": 0.643,
+          "name": "AAindex1 #261"
+        },
+        {
+          "column": 262,
+          "status": "kept",
+          "max_r_existing": 0.7273,
+          "name": "AAindex1 #262"
+        },
+        {
+          "column": 263,
+          "status": "kept",
+          "max_r_existing": 0.6746,
+          "name": "AAindex1 #263"
+        },
+        {
+          "column": 264,
+          "status": "kept",
+          "max_r_existing": 0.5253,
+          "name": "AAindex1 #264"
+        },
+        {
+          "column": 265,
+          "status": "kept",
+          "max_r_existing": 0.4769,
+          "name": "AAindex1 #265"
+        },
+        {
+          "column": 266,
+          "status": "kept",
+          "max_r_existing": 0.5101,
+          "name": "AAindex1 #266"
+        },
+        {
+          "column": 267,
+          "status": "kept",
+          "max_r_existing": 0.5998,
+          "name": "AAindex1 #267"
+        },
+        {
+          "column": 268,
+          "status": "kept",
+          "max_r_existing": 0.5528,
+          "name": "AAindex1 #268"
+        },
+        {
+          "column": 269,
+          "status": "kept",
+          "max_r_existing": 0.6255,
+          "name": "AAindex1 #269"
+        },
+        {
+          "column": 270,
+          "status": "kept",
+          "max_r_existing": 0.706,
+          "name": "AAindex1 #270"
+        },
+        {
+          "column": 271,
+          "status": "kept",
+          "max_r_existing": 0.6272,
+          "name": "AAindex1 #271"
+        },
+        {
+          "column": 272,
+          "status": "kept",
+          "max_r_existing": 0.6079,
+          "name": "AAindex1 #272"
+        },
+        {
+          "column": 273,
+          "status": "kept",
+          "max_r_existing": 0.3215,
+          "name": "AAindex1 #273"
+        },
+        {
+          "column": 274,
+          "status": "kept",
+          "max_r_existing": 0.4885,
+          "name": "AAindex1 #274"
+        },
+        {
+          "column": 275,
+          "status": "kept",
+          "max_r_existing": 0.6291,
+          "name": "AAindex1 #275"
+        },
+        {
+          "column": 276,
+          "status": "within",
+          "match": "AAindex1 #275",
+          "r": 0.9562,
+          "name": "AAindex1 #276"
+        },
+        {
+          "column": 277,
+          "status": "kept",
+          "max_r_existing": 0.6318,
+          "name": "AAindex1 #277"
+        },
+        {
+          "column": 278,
+          "status": "kept",
+          "max_r_existing": 0.7595,
+          "name": "AAindex1 #278"
+        },
+        {
+          "column": 279,
+          "status": "kept",
+          "max_r_existing": 0.4689,
+          "name": "AAindex1 #279"
+        },
+        {
+          "column": 280,
+          "status": "kept",
+          "max_r_existing": 0.5387,
+          "name": "AAindex1 #280"
+        },
+        {
+          "column": 281,
+          "status": "kept",
+          "max_r_existing": 0.6408,
+          "name": "AAindex1 #281"
+        },
+        {
+          "column": 282,
+          "status": "kept",
+          "max_r_existing": 0.5332,
+          "name": "AAindex1 #282"
+        },
+        {
+          "column": 283,
+          "status": "kept",
+          "max_r_existing": 0.4379,
+          "name": "AAindex1 #283"
+        },
+        {
+          "column": 284,
+          "status": "kept",
+          "max_r_existing": 0.5691,
+          "name": "AAindex1 #284"
+        },
+        {
+          "column": 285,
+          "status": "kept",
+          "max_r_existing": 0.6753,
+          "name": "AAindex1 #285"
+        },
+        {
+          "column": 286,
+          "status": "kept",
+          "max_r_existing": 0.6507,
+          "name": "AAindex1 #286"
+        },
+        {
+          "column": 287,
+          "status": "kept",
+          "max_r_existing": 0.8218,
+          "name": "AAindex1 #287"
+        },
+        {
+          "column": 288,
+          "status": "kept",
+          "max_r_existing": 0.7143,
+          "name": "AAindex1 #288"
+        },
+        {
+          "column": 289,
+          "status": "kept",
+          "max_r_existing": 0.771,
+          "name": "AAindex1 #289"
+        },
+        {
+          "column": 290,
+          "status": "within",
+          "match": "AAindex1 #289",
+          "r": 0.9529,
+          "name": "AAindex1 #290"
+        },
+        {
+          "column": 291,
+          "status": "kept",
+          "max_r_existing": 0.7061,
+          "name": "AAindex1 #291"
+        },
+        {
+          "column": 292,
+          "status": "kept",
+          "max_r_existing": 0.582,
+          "name": "AAindex1 #292"
+        },
+        {
+          "column": 293,
+          "status": "kept",
+          "max_r_existing": 0.5956,
+          "name": "AAindex1 #293"
+        },
+        {
+          "column": 294,
+          "status": "kept",
+          "max_r_existing": 0.396,
+          "name": "AAindex1 #294"
+        },
+        {
+          "column": 295,
+          "status": "kept",
+          "max_r_existing": 0.541,
+          "name": "AAindex1 #295"
+        },
+        {
+          "column": 296,
+          "status": "within",
+          "match": "AAindex1 #181",
+          "r": 0.9761,
+          "name": "AAindex1 #296"
+        },
+        {
+          "column": 297,
+          "status": "within",
+          "match": "AAindex1 #181",
+          "r": 0.9538,
+          "name": "AAindex1 #297"
+        },
+        {
+          "column": 298,
+          "status": "kept",
+          "max_r_existing": 0.7565,
+          "name": "AAindex1 #298"
+        },
+        {
+          "column": 299,
+          "status": "kept",
+          "max_r_existing": 0.6943,
+          "name": "AAindex1 #299"
+        },
+        {
+          "column": 300,
+          "status": "kept",
+          "max_r_existing": 0.521,
+          "name": "AAindex1 #300"
+        },
+        {
+          "column": 301,
+          "status": "kept",
+          "max_r_existing": 0.4277,
+          "name": "AAindex1 #301"
+        },
+        {
+          "column": 302,
+          "status": "kept",
+          "max_r_existing": 0.4384,
+          "name": "AAindex1 #302"
+        },
+        {
+          "column": 303,
+          "status": "kept",
+          "max_r_existing": 0.6735,
+          "name": "AAindex1 #303"
+        },
+        {
+          "column": 304,
+          "status": "kept",
+          "max_r_existing": 0.6996,
+          "name": "AAindex1 #304"
+        },
+        {
+          "column": 305,
+          "status": "kept",
+          "max_r_existing": 0.6331,
+          "name": "AAindex1 #305"
+        },
+        {
+          "column": 306,
+          "status": "kept",
+          "max_r_existing": 0.7069,
+          "name": "AAindex1 #306"
+        },
+        {
+          "column": 307,
+          "status": "kept",
+          "max_r_existing": 0.7674,
+          "name": "AAindex1 #307"
+        },
+        {
+          "column": 308,
+          "status": "kept",
+          "max_r_existing": 0.7296,
+          "name": "AAindex1 #308"
+        },
+        {
+          "column": 309,
+          "status": "kept",
+          "max_r_existing": 0.5537,
+          "name": "AAindex1 #309"
+        },
+        {
+          "column": 310,
+          "status": "kept",
+          "max_r_existing": 0.6562,
+          "name": "AAindex1 #310"
+        },
+        {
+          "column": 311,
+          "status": "kept",
+          "max_r_existing": 0.7993,
+          "name": "AAindex1 #311"
+        },
+        {
+          "column": 312,
+          "status": "kept",
+          "max_r_existing": 0.8603,
+          "name": "AAindex1 #312"
+        },
+        {
+          "column": 313,
+          "status": "within",
+          "match": "AAindex1 #67",
+          "r": 0.9538,
+          "name": "AAindex1 #313"
+        },
+        {
+          "column": 314,
+          "status": "kept",
+          "max_r_existing": 0.8182,
+          "name": "AAindex1 #314"
+        },
+        {
+          "column": 315,
+          "status": "existing",
+          "match": "aux[664] MT-WT weight",
+          "r": 0.9635,
+          "name": "AAindex1 #315"
+        },
+        {
+          "column": 316,
+          "status": "kept",
+          "max_r_existing": 0.8123,
+          "name": "AAindex1 #316"
+        },
+        {
+          "column": 317,
+          "status": "kept",
+          "max_r_existing": 0.8146,
+          "name": "AAindex1 #317"
+        },
+        {
+          "column": 318,
+          "status": "existing",
+          "match": "aux[663] MT-WT area",
+          "r": 0.9884,
+          "name": "AAindex1 #318"
+        },
+        {
+          "column": 319,
+          "status": "within",
+          "match": "AAindex1 #33",
+          "r": 0.9614,
+          "name": "AAindex1 #319"
+        },
+        {
+          "column": 320,
+          "status": "within",
+          "match": "AAindex1 #9",
+          "r": 0.9796,
+          "name": "AAindex1 #320"
+        },
+        {
+          "column": 321,
+          "status": "kept",
+          "max_r_existing": 0.4154,
+          "name": "AAindex1 #321"
+        },
+        {
+          "column": 322,
+          "status": "within",
+          "match": "AAindex1 #321",
+          "r": 1.0,
+          "name": "AAindex1 #322"
+        },
+        {
+          "column": 323,
+          "status": "kept",
+          "max_r_existing": 0.6298,
+          "name": "AAindex1 #323"
+        },
+        {
+          "column": 324,
+          "status": "kept",
+          "max_r_existing": 0.4283,
+          "name": "AAindex1 #324"
+        },
+        {
+          "column": 325,
+          "status": "kept",
+          "max_r_existing": 0.6958,
+          "name": "AAindex1 #325"
+        },
+        {
+          "column": 326,
+          "status": "kept",
+          "max_r_existing": 0.8539,
+          "name": "AAindex1 #326"
+        },
+        {
+          "column": 327,
+          "status": "kept",
+          "max_r_existing": 0.5431,
+          "name": "AAindex1 #327"
+        },
+        {
+          "column": 328,
+          "status": "kept",
+          "max_r_existing": 0.4437,
+          "name": "AAindex1 #328"
+        },
+        {
+          "column": 329,
+          "status": "kept",
+          "max_r_existing": 0.681,
+          "name": "AAindex1 #329"
+        },
+        {
+          "column": 330,
+          "status": "kept",
+          "max_r_existing": 0.4675,
+          "name": "AAindex1 #330"
+        },
+        {
+          "column": 331,
+          "status": "kept",
+          "max_r_existing": 0.586,
+          "name": "AAindex1 #331"
+        },
+        {
+          "column": 332,
+          "status": "kept",
+          "max_r_existing": 0.6881,
+          "name": "AAindex1 #332"
+        },
+        {
+          "column": 333,
+          "status": "kept",
+          "max_r_existing": 0.5086,
+          "name": "AAindex1 #333"
+        },
+        {
+          "column": 334,
+          "status": "kept",
+          "max_r_existing": 0.6671,
+          "name": "AAindex1 #334"
+        },
+        {
+          "column": 335,
+          "status": "kept",
+          "max_r_existing": 0.804,
+          "name": "AAindex1 #335"
+        },
+        {
+          "column": 336,
+          "status": "kept",
+          "max_r_existing": 0.4538,
+          "name": "AAindex1 #336"
+        },
+        {
+          "column": 337,
+          "status": "kept",
+          "max_r_existing": 0.4865,
+          "name": "AAindex1 #337"
+        },
+        {
+          "column": 338,
+          "status": "within",
+          "match": "AAindex1 #118",
+          "r": 0.9636,
+          "name": "AAindex1 #338"
+        },
+        {
+          "column": 339,
+          "status": "kept",
+          "max_r_existing": 0.7337,
+          "name": "AAindex1 #339"
+        },
+        {
+          "column": 340,
+          "status": "kept",
+          "max_r_existing": 0.744,
+          "name": "AAindex1 #340"
+        },
+        {
+          "column": 341,
+          "status": "kept",
+          "max_r_existing": 0.527,
+          "name": "AAindex1 #341"
+        },
+        {
+          "column": 342,
+          "status": "kept",
+          "max_r_existing": 0.6003,
+          "name": "AAindex1 #342"
+        },
+        {
+          "column": 343,
+          "status": "within",
+          "match": "AAindex1 #342",
+          "r": 0.9741,
+          "name": "AAindex1 #343"
+        },
+        {
+          "column": 344,
+          "status": "kept",
+          "max_r_existing": 0.2656,
+          "name": "AAindex1 #344"
+        },
+        {
+          "column": 345,
+          "status": "within",
+          "match": "AAindex1 #61",
+          "r": 0.9524,
+          "name": "AAindex1 #345"
+        },
+        {
+          "column": 346,
+          "status": "kept",
+          "max_r_existing": 0.5202,
+          "name": "AAindex1 #346"
+        },
+        {
+          "column": 347,
+          "status": "kept",
+          "max_r_existing": 0.6998,
+          "name": "AAindex1 #347"
+        },
+        {
+          "column": 348,
+          "status": "kept",
+          "max_r_existing": 0.6669,
+          "name": "AAindex1 #348"
+        },
+        {
+          "column": 349,
+          "status": "kept",
+          "max_r_existing": 0.589,
+          "name": "AAindex1 #349"
+        },
+        {
+          "column": 350,
+          "status": "within",
+          "match": "AAindex1 #347",
+          "r": 0.9567,
+          "name": "AAindex1 #350"
+        },
+        {
+          "column": 351,
+          "status": "kept",
+          "max_r_existing": 0.6108,
+          "name": "AAindex1 #351"
+        },
+        {
+          "column": 352,
+          "status": "kept",
+          "max_r_existing": 0.9291,
+          "name": "AAindex1 #352"
+        },
+        {
+          "column": 353,
+          "status": "within",
+          "match": "AAindex1 #9",
+          "r": 0.9801,
+          "name": "AAindex1 #353"
+        },
+        {
+          "column": 354,
+          "status": "within",
+          "match": "AAindex1 #67",
+          "r": 0.9511,
+          "name": "AAindex1 #354"
+        },
+        {
+          "column": 355,
+          "status": "kept",
+          "max_r_existing": 0.9051,
+          "name": "AAindex1 #355"
+        },
+        {
+          "column": 356,
+          "status": "kept",
+          "max_r_existing": 0.6734,
+          "name": "AAindex1 #356"
+        },
+        {
+          "column": 357,
+          "status": "within",
+          "match": "AAindex1 #1",
+          "r": 0.9606,
+          "name": "AAindex1 #357"
+        },
+        {
+          "column": 358,
+          "status": "kept",
+          "max_r_existing": 0.5704,
+          "name": "AAindex1 #358"
+        },
+        {
+          "column": 359,
+          "status": "kept",
+          "max_r_existing": 0.8036,
+          "name": "AAindex1 #359"
+        },
+        {
+          "column": 360,
+          "status": "kept",
+          "max_r_existing": 0.7401,
+          "name": "AAindex1 #360"
+        },
+        {
+          "column": 361,
+          "status": "kept",
+          "max_r_existing": 0.6304,
+          "name": "AAindex1 #361"
+        },
+        {
+          "column": 362,
+          "status": "within",
+          "match": "AAindex1 #255",
+          "r": 0.9674,
+          "name": "AAindex1 #362"
+        },
+        {
+          "column": 363,
+          "status": "kept",
+          "max_r_existing": 0.392,
+          "name": "AAindex1 #363"
+        },
+        {
+          "column": 364,
+          "status": "kept",
+          "max_r_existing": 0.7505,
+          "name": "AAindex1 #364"
+        },
+        {
+          "column": 365,
+          "status": "within",
+          "match": "AAindex1 #118",
+          "r": 0.9577,
+          "name": "AAindex1 #365"
+        },
+        {
+          "column": 366,
+          "status": "kept",
+          "max_r_existing": 0.3949,
+          "name": "AAindex1 #366"
+        },
+        {
+          "column": 367,
+          "status": "kept",
+          "max_r_existing": 0.4836,
+          "name": "AAindex1 #367"
+        },
+        {
+          "column": 368,
+          "status": "kept",
+          "max_r_existing": 0.6192,
+          "name": "AAindex1 #368"
+        },
+        {
+          "column": 369,
+          "status": "kept",
+          "max_r_existing": 0.6571,
+          "name": "AAindex1 #369"
+        },
+        {
+          "column": 370,
+          "status": "kept",
+          "max_r_existing": 0.6524,
+          "name": "AAindex1 #370"
+        },
+        {
+          "column": 371,
+          "status": "kept",
+          "max_r_existing": 0.8226,
+          "name": "AAindex1 #371"
+        },
+        {
+          "column": 372,
+          "status": "kept",
+          "max_r_existing": 0.3348,
+          "name": "AAindex1 #372"
+        },
+        {
+          "column": 373,
+          "status": "kept",
+          "max_r_existing": 0.7954,
+          "name": "AAindex1 #373"
+        },
+        {
+          "column": 374,
+          "status": "kept",
+          "max_r_existing": 0.6955,
+          "name": "AAindex1 #374"
+        },
+        {
+          "column": 375,
+          "status": "kept",
+          "max_r_existing": 0.5819,
+          "name": "AAindex1 #375"
+        },
+        {
+          "column": 376,
+          "status": "kept",
+          "max_r_existing": 0.4806,
+          "name": "AAindex1 #376"
+        },
+        {
+          "column": 377,
+          "status": "kept",
+          "max_r_existing": 0.6588,
+          "name": "AAindex1 #377"
+        },
+        {
+          "column": 378,
+          "status": "kept",
+          "max_r_existing": 0.3982,
+          "name": "AAindex1 #378"
+        },
+        {
+          "column": 379,
+          "status": "kept",
+          "max_r_existing": 0.6663,
+          "name": "AAindex1 #379"
+        },
+        {
+          "column": 380,
+          "status": "kept",
+          "max_r_existing": 0.8203,
+          "name": "AAindex1 #380"
+        },
+        {
+          "column": 381,
+          "status": "kept",
+          "max_r_existing": 0.7983,
+          "name": "AAindex1 #381"
+        },
+        {
+          "column": 382,
+          "status": "kept",
+          "max_r_existing": 0.8696,
+          "name": "AAindex1 #382"
+        },
+        {
+          "column": 383,
+          "status": "within",
+          "match": "AAindex1 #9",
+          "r": 0.9507,
+          "name": "AAindex1 #383"
+        },
+        {
+          "column": 384,
+          "status": "kept",
+          "max_r_existing": 0.3987,
+          "name": "AAindex1 #384"
+        },
+        {
+          "column": 385,
+          "status": "kept",
+          "max_r_existing": 0.3651,
+          "name": "AAindex1 #385"
+        },
+        {
+          "column": 386,
+          "status": "kept",
+          "max_r_existing": 0.6477,
+          "name": "AAindex1 #386"
+        },
+        {
+          "column": 387,
+          "status": "kept",
+          "max_r_existing": 0.8015,
+          "name": "AAindex1 #387"
+        },
+        {
+          "column": 388,
+          "status": "kept",
+          "max_r_existing": 0.8495,
+          "name": "AAindex1 #388"
+        },
+        {
+          "column": 389,
+          "status": "within",
+          "match": "AAindex1 #238",
+          "r": 0.9694,
+          "name": "AAindex1 #389"
+        },
+        {
+          "column": 390,
+          "status": "kept",
+          "max_r_existing": 0.8425,
+          "name": "AAindex1 #390"
+        },
+        {
+          "column": 391,
+          "status": "kept",
+          "max_r_existing": 0.608,
+          "name": "AAindex1 #391"
+        },
+        {
+          "column": 392,
+          "status": "kept",
+          "max_r_existing": 0.6871,
+          "name": "AAindex1 #392"
+        },
+        {
+          "column": 393,
+          "status": "kept",
+          "max_r_existing": 0.5724,
+          "name": "AAindex1 #393"
+        },
+        {
+          "column": 394,
+          "status": "kept",
+          "max_r_existing": 0.8132,
+          "name": "AAindex1 #394"
+        },
+        {
+          "column": 395,
+          "status": "within",
+          "match": "AAindex1 #394",
+          "r": 0.9963,
+          "name": "AAindex1 #395"
+        },
+        {
+          "column": 396,
+          "status": "kept",
+          "max_r_existing": 0.757,
+          "name": "AAindex1 #396"
+        },
+        {
+          "column": 397,
+          "status": "kept",
+          "max_r_existing": 0.6398,
+          "name": "AAindex1 #397"
+        },
+        {
+          "column": 398,
+          "status": "kept",
+          "max_r_existing": 0.8252,
+          "name": "AAindex1 #398"
+        },
+        {
+          "column": 399,
+          "status": "kept",
+          "max_r_existing": 0.6559,
+          "name": "AAindex1 #399"
+        },
+        {
+          "column": 400,
+          "status": "existing",
+          "match": "aux[665] MT-WT charge",
+          "r": 0.9555,
+          "name": "AAindex1 #400"
+        },
+        {
+          "column": 401,
+          "status": "kept",
+          "max_r_existing": 0.7517,
+          "name": "AAindex1 #401"
+        },
+        {
+          "column": 402,
+          "status": "kept",
+          "max_r_existing": 0.6103,
+          "name": "AAindex1 #402"
+        },
+        {
+          "column": 403,
+          "status": "kept",
+          "max_r_existing": 0.3463,
+          "name": "AAindex1 #403"
+        },
+        {
+          "column": 404,
+          "status": "kept",
+          "max_r_existing": 0.4068,
+          "name": "AAindex1 #404"
+        },
+        {
+          "column": 405,
+          "status": "kept",
+          "max_r_existing": 0.6578,
+          "name": "AAindex1 #405"
+        },
+        {
+          "column": 406,
+          "status": "kept",
+          "max_r_existing": 0.667,
+          "name": "AAindex1 #406"
+        },
+        {
+          "column": 407,
+          "status": "kept",
+          "max_r_existing": 0.6616,
+          "name": "AAindex1 #407"
+        },
+        {
+          "column": 408,
+          "status": "kept",
+          "max_r_existing": 0.6599,
+          "name": "AAindex1 #408"
+        },
+        {
+          "column": 409,
+          "status": "kept",
+          "max_r_existing": 0.5486,
+          "name": "AAindex1 #409"
+        },
+        {
+          "column": 410,
+          "status": "kept",
+          "max_r_existing": 0.6802,
+          "name": "AAindex1 #410"
+        },
+        {
+          "column": 411,
+          "status": "kept",
+          "max_r_existing": 0.5804,
+          "name": "AAindex1 #411"
+        },
+        {
+          "column": 412,
+          "status": "kept",
+          "max_r_existing": 0.7135,
+          "name": "AAindex1 #412"
+        },
+        {
+          "column": 413,
+          "status": "kept",
+          "max_r_existing": 0.7049,
+          "name": "AAindex1 #413"
+        },
+        {
+          "column": 414,
+          "status": "kept",
+          "max_r_existing": 0.709,
+          "name": "AAindex1 #414"
+        },
+        {
+          "column": 415,
+          "status": "kept",
+          "max_r_existing": 0.6546,
+          "name": "AAindex1 #415"
+        },
+        {
+          "column": 416,
+          "status": "kept",
+          "max_r_existing": 0.5405,
+          "name": "AAindex1 #416"
+        },
+        {
+          "column": 417,
+          "status": "kept",
+          "max_r_existing": 0.4212,
+          "name": "AAindex1 #417"
+        },
+        {
+          "column": 418,
+          "status": "within",
+          "match": "AAindex1 #335",
+          "r": 0.9521,
+          "name": "AAindex1 #418"
+        },
+        {
+          "column": 419,
+          "status": "kept",
+          "max_r_existing": 0.4363,
+          "name": "AAindex1 #419"
+        },
+        {
+          "column": 420,
+          "status": "kept",
+          "max_r_existing": 0.4878,
+          "name": "AAindex1 #420"
+        },
+        {
+          "column": 421,
+          "status": "kept",
+          "max_r_existing": 0.5833,
+          "name": "AAindex1 #421"
+        },
+        {
+          "column": 422,
+          "status": "kept",
+          "max_r_existing": 0.5858,
+          "name": "AAindex1 #422"
+        },
+        {
+          "column": 423,
+          "status": "within",
+          "match": "AAindex1 #422",
+          "r": 0.9654,
+          "name": "AAindex1 #423"
+        },
+        {
+          "column": 424,
+          "status": "kept",
+          "max_r_existing": 0.7412,
+          "name": "AAindex1 #424"
+        },
+        {
+          "column": 425,
+          "status": "kept",
+          "max_r_existing": 0.6331,
+          "name": "AAindex1 #425"
+        },
+        {
+          "column": 426,
+          "status": "kept",
+          "max_r_existing": 0.7029,
+          "name": "AAindex1 #426"
+        },
+        {
+          "column": 427,
+          "status": "kept",
+          "max_r_existing": 0.7396,
+          "name": "AAindex1 #427"
+        },
+        {
+          "column": 428,
+          "status": "kept",
+          "max_r_existing": 0.6436,
+          "name": "AAindex1 #428"
+        },
+        {
+          "column": 429,
+          "status": "kept",
+          "max_r_existing": 0.7469,
+          "name": "AAindex1 #429"
+        },
+        {
+          "column": 430,
+          "status": "kept",
+          "max_r_existing": 0.5936,
+          "name": "AAindex1 #430"
+        },
+        {
+          "column": 431,
+          "status": "within",
+          "match": "AAindex1 #83",
+          "r": 0.9559,
+          "name": "AAindex1 #431"
+        },
+        {
+          "column": 432,
+          "status": "kept",
+          "max_r_existing": 0.5975,
+          "name": "AAindex1 #432"
+        },
+        {
+          "column": 433,
+          "status": "kept",
+          "max_r_existing": 0.803,
+          "name": "AAindex1 #433"
+        },
+        {
+          "column": 434,
+          "status": "kept",
+          "max_r_existing": 0.7519,
+          "name": "AAindex1 #434"
+        },
+        {
+          "column": 435,
+          "status": "kept",
+          "max_r_existing": 0.7716,
+          "name": "AAindex1 #435"
+        },
+        {
+          "column": 436,
+          "status": "kept",
+          "max_r_existing": 0.7654,
+          "name": "AAindex1 #436"
+        },
+        {
+          "column": 437,
+          "status": "kept",
+          "max_r_existing": 0.7001,
+          "name": "AAindex1 #437"
+        },
+        {
+          "column": 438,
+          "status": "kept",
+          "max_r_existing": 0.6487,
+          "name": "AAindex1 #438"
+        },
+        {
+          "column": 439,
+          "status": "kept",
+          "max_r_existing": 0.6993,
+          "name": "AAindex1 #439"
+        },
+        {
+          "column": 440,
+          "status": "within",
+          "match": "AAindex1 #439",
+          "r": 0.9693,
+          "name": "AAindex1 #440"
+        },
+        {
+          "column": 441,
+          "status": "kept",
+          "max_r_existing": 0.5611,
+          "name": "AAindex1 #441"
+        },
+        {
+          "column": 442,
+          "status": "within",
+          "match": "AAindex1 #441",
+          "r": 0.9735,
+          "name": "AAindex1 #442"
+        },
+        {
+          "column": 443,
+          "status": "kept",
+          "max_r_existing": 0.7384,
+          "name": "AAindex1 #443"
+        },
+        {
+          "column": 444,
+          "status": "kept",
+          "max_r_existing": 0.7483,
+          "name": "AAindex1 #444"
+        },
+        {
+          "column": 445,
+          "status": "kept",
+          "max_r_existing": 0.906,
+          "name": "AAindex1 #445"
+        },
+        {
+          "column": 446,
+          "status": "kept",
+          "max_r_existing": 0.9234,
+          "name": "AAindex1 #446"
+        },
+        {
+          "column": 447,
+          "status": "within",
+          "match": "AAindex1 #446",
+          "r": 0.9809,
+          "name": "AAindex1 #447"
+        },
+        {
+          "column": 448,
+          "status": "within",
+          "match": "AAindex1 #446",
+          "r": 0.9539,
+          "name": "AAindex1 #448"
+        },
+        {
+          "column": 449,
+          "status": "kept",
+          "max_r_existing": 0.7805,
+          "name": "AAindex1 #449"
+        },
+        {
+          "column": 450,
+          "status": "kept",
+          "max_r_existing": 0.6132,
+          "name": "AAindex1 #450"
+        },
+        {
+          "column": 451,
+          "status": "kept",
+          "max_r_existing": 0.4608,
+          "name": "AAindex1 #451"
+        },
+        {
+          "column": 452,
+          "status": "kept",
+          "max_r_existing": 0.8897,
+          "name": "AAindex1 #452"
+        },
+        {
+          "column": 453,
+          "status": "kept",
+          "max_r_existing": 0.8592,
+          "name": "AAindex1 #453"
+        },
+        {
+          "column": 454,
+          "status": "kept",
+          "max_r_existing": 0.6356,
+          "name": "AAindex1 #454"
+        },
+        {
+          "column": 455,
+          "status": "within",
+          "match": "AAindex1 #63",
+          "r": 0.9676,
+          "name": "AAindex1 #455"
+        },
+        {
+          "column": 456,
+          "status": "within",
+          "match": "AAindex1 #133",
+          "r": 0.9937,
+          "name": "AAindex1 #456"
+        },
+        {
+          "column": 457,
+          "status": "within",
+          "match": "AAindex1 #196",
+          "r": 0.9591,
+          "name": "AAindex1 #457"
+        },
+        {
+          "column": 458,
+          "status": "within",
+          "match": "AAindex1 #133",
+          "r": 0.9779,
+          "name": "AAindex1 #458"
+        },
+        {
+          "column": 459,
+          "status": "kept",
+          "max_r_existing": 0.5335,
+          "name": "AAindex1 #459"
+        },
+        {
+          "column": 460,
+          "status": "kept",
+          "max_r_existing": 0.5568,
+          "name": "AAindex1 #460"
+        },
+        {
+          "column": 461,
+          "status": "kept",
+          "max_r_existing": 0.5692,
+          "name": "AAindex1 #461"
+        },
+        {
+          "column": 462,
+          "status": "kept",
+          "max_r_existing": 0.6535,
+          "name": "AAindex1 #462"
+        },
+        {
+          "column": 463,
+          "status": "kept",
+          "max_r_existing": 0.5804,
+          "name": "AAindex1 #463"
+        },
+        {
+          "column": 464,
+          "status": "kept",
+          "max_r_existing": 0.7488,
+          "name": "AAindex1 #464"
+        },
+        {
+          "column": 465,
+          "status": "within",
+          "match": "AAindex1 #464",
+          "r": 0.9659,
+          "name": "AAindex1 #465"
+        },
+        {
+          "column": 466,
+          "status": "kept",
+          "max_r_existing": 0.6836,
+          "name": "AAindex1 #466"
+        },
+        {
+          "column": 467,
+          "status": "within",
+          "match": "AAindex1 #205",
+          "r": 0.9578,
+          "name": "AAindex1 #467"
+        },
+        {
+          "column": 468,
+          "status": "kept",
+          "max_r_existing": 0.575,
+          "name": "AAindex1 #468"
+        },
+        {
+          "column": 469,
+          "status": "kept",
+          "max_r_existing": 0.6475,
+          "name": "AAindex1 #469"
+        },
+        {
+          "column": 470,
+          "status": "kept",
+          "max_r_existing": 0.8074,
+          "name": "AAindex1 #470"
+        },
+        {
+          "column": 471,
+          "status": "kept",
+          "max_r_existing": 0.4793,
+          "name": "AAindex1 #471"
+        },
+        {
+          "column": 472,
+          "status": "kept",
+          "max_r_existing": 0.5748,
+          "name": "AAindex1 #472"
+        },
+        {
+          "column": 473,
+          "status": "existing",
+          "match": "aux[661] MT-WT volume",
+          "r": 0.9937,
+          "name": "AAindex1 #473"
+        },
+        {
+          "column": 474,
+          "status": "existing",
+          "match": "aux[661] MT-WT volume",
+          "r": 0.9923,
+          "name": "AAindex1 #474"
+        },
+        {
+          "column": 475,
+          "status": "within",
+          "match": "AAindex1 #378",
+          "r": 1.0,
+          "name": "AAindex1 #475"
+        },
+        {
+          "column": 476,
+          "status": "within",
+          "match": "AAindex1 #169",
+          "r": 0.9595,
+          "name": "AAindex1 #476"
+        },
+        {
+          "column": 477,
+          "status": "kept",
+          "max_r_existing": 0.6537,
+          "name": "AAindex1 #477"
+        },
+        {
+          "column": 478,
+          "status": "kept",
+          "max_r_existing": 0.6578,
+          "name": "AAindex1 #478"
+        },
+        {
+          "column": 479,
+          "status": "kept",
+          "max_r_existing": 0.55,
+          "name": "AAindex1 #479"
+        },
+        {
+          "column": 480,
+          "status": "kept",
+          "max_r_existing": 0.4584,
+          "name": "AAindex1 #480"
+        },
+        {
+          "column": 481,
+          "status": "kept",
+          "max_r_existing": 0.8801,
+          "name": "AAindex1 #481"
+        },
+        {
+          "column": 482,
+          "status": "kept",
+          "max_r_existing": 0.763,
+          "name": "AAindex1 #482"
+        },
+        {
+          "column": 483,
+          "status": "existing",
+          "match": "aux[662] MT-WT hydropathy",
+          "r": 0.9924,
+          "name": "AAindex1 #483"
+        },
+        {
+          "column": 484,
+          "status": "kept",
+          "max_r_existing": 0.8153,
+          "name": "AAindex1 #484"
+        },
+        {
+          "column": 485,
+          "status": "within",
+          "match": "AAindex1 #484",
+          "r": 0.9502,
+          "name": "AAindex1 #485"
+        },
+        {
+          "column": 486,
+          "status": "within",
+          "match": "AAindex1 #484",
+          "r": 0.9682,
+          "name": "AAindex1 #486"
+        },
+        {
+          "column": 487,
+          "status": "kept",
+          "max_r_existing": 0.6932,
+          "name": "AAindex1 #487"
+        },
+        {
+          "column": 488,
+          "status": "kept",
+          "max_r_existing": 0.8686,
+          "name": "AAindex1 #488"
+        },
+        {
+          "column": 489,
+          "status": "kept",
+          "max_r_existing": 0.866,
+          "name": "AAindex1 #489"
+        },
+        {
+          "column": 490,
+          "status": "kept",
+          "max_r_existing": 0.6246,
+          "name": "AAindex1 #490"
+        },
+        {
+          "column": 491,
+          "status": "kept",
+          "max_r_existing": 0.4279,
+          "name": "AAindex1 #491"
+        },
+        {
+          "column": 492,
+          "status": "kept",
+          "max_r_existing": 0.5468,
+          "name": "AAindex1 #492"
+        },
+        {
+          "column": 493,
+          "status": "kept",
+          "max_r_existing": 0.767,
+          "name": "AAindex1 #493"
+        },
+        {
+          "column": 494,
+          "status": "kept",
+          "max_r_existing": 0.6951,
+          "name": "AAindex1 #494"
+        },
+        {
+          "column": 495,
+          "status": "kept",
+          "max_r_existing": 0.753,
+          "name": "AAindex1 #495"
+        },
+        {
+          "column": 496,
+          "status": "kept",
+          "max_r_existing": 0.6179,
+          "name": "AAindex1 #496"
+        },
+        {
+          "column": 497,
+          "status": "kept",
+          "max_r_existing": 0.6862,
+          "name": "AAindex1 #497"
+        },
+        {
+          "column": 498,
+          "status": "kept",
+          "max_r_existing": 0.4212,
+          "name": "AAindex1 #498"
+        },
+        {
+          "column": 499,
+          "status": "kept",
+          "max_r_existing": 0.8006,
+          "name": "AAindex1 #499"
+        },
+        {
+          "column": 500,
+          "status": "kept",
+          "max_r_existing": 0.9032,
+          "name": "AAindex1 #500"
+        },
+        {
+          "column": 501,
+          "status": "kept",
+          "max_r_existing": 0.7762,
+          "name": "AAindex1 #501"
+        },
+        {
+          "column": 502,
+          "status": "kept",
+          "max_r_existing": 0.6662,
+          "name": "AAindex1 #502"
+        },
+        {
+          "column": 503,
+          "status": "existing",
+          "match": "aux[661] MT-WT volume",
+          "r": 0.9657,
+          "name": "AAindex1 #503"
+        },
+        {
+          "column": 504,
+          "status": "existing",
+          "match": "aux[663] MT-WT area",
+          "r": 0.9598,
+          "name": "AAindex1 #504"
+        },
+        {
+          "column": 505,
+          "status": "kept",
+          "max_r_existing": 0.5085,
+          "name": "AAindex1 #505"
+        },
+        {
+          "column": 506,
+          "status": "within",
+          "match": "AAindex1 #388",
+          "r": 0.9987,
+          "name": "AAindex1 #506"
+        },
+        {
+          "column": 507,
+          "status": "within",
+          "match": "AAindex1 #34",
+          "r": 0.9865,
+          "name": "AAindex1 #507"
+        },
+        {
+          "column": 508,
+          "status": "kept",
+          "max_r_existing": 0.8306,
+          "name": "AAindex1 #508"
+        },
+        {
+          "column": 509,
+          "status": "kept",
+          "max_r_existing": 0.6952,
+          "name": "AAindex1 #509"
+        },
+        {
+          "column": 510,
+          "status": "within",
+          "match": "AAindex1 #33",
+          "r": 0.9665,
+          "name": "AAindex1 #510"
+        },
+        {
+          "column": 511,
+          "status": "within",
+          "match": "AAindex1 #67",
+          "r": 0.9585,
+          "name": "AAindex1 #511"
+        },
+        {
+          "column": 512,
+          "status": "kept",
+          "max_r_existing": 0.817,
+          "name": "AAindex1 #512"
+        },
+        {
+          "column": 513,
+          "status": "kept",
+          "max_r_existing": 0.8679,
+          "name": "AAindex1 #513"
+        },
+        {
+          "column": 514,
+          "status": "within",
+          "match": "AAindex1 #110",
+          "r": 0.9524,
+          "name": "AAindex1 #514"
+        },
+        {
+          "column": 515,
+          "status": "kept",
+          "max_r_existing": 0.763,
+          "name": "AAindex1 #515"
+        },
+        {
+          "column": 516,
+          "status": "within",
+          "match": "AAindex1 #209",
+          "r": 0.9614,
+          "name": "AAindex1 #516"
+        },
+        {
+          "column": 517,
+          "status": "within",
+          "match": "AAindex1 #364",
+          "r": 0.9999,
+          "name": "AAindex1 #517"
+        },
+        {
+          "column": 518,
+          "status": "kept",
+          "max_r_existing": 0.7625,
+          "name": "AAindex1 #518"
+        },
+        {
+          "column": 519,
+          "status": "within",
+          "match": "AAindex1 #518",
+          "r": 0.9907,
+          "name": "AAindex1 #519"
+        },
+        {
+          "column": 520,
+          "status": "kept",
+          "max_r_existing": 0.7435,
+          "name": "AAindex1 #520"
+        },
+        {
+          "column": 521,
+          "status": "within",
+          "match": "AAindex1 #520",
+          "r": 0.9931,
+          "name": "AAindex1 #521"
+        },
+        {
+          "column": 522,
+          "status": "within",
+          "match": "AAindex1 #518",
+          "r": 0.973,
+          "name": "AAindex1 #522"
+        },
+        {
+          "column": 523,
+          "status": "within",
+          "match": "AAindex1 #520",
+          "r": 0.9731,
+          "name": "AAindex1 #523"
+        },
+        {
+          "column": 524,
+          "status": "within",
+          "match": "AAindex1 #238",
+          "r": 0.9568,
+          "name": "AAindex1 #524"
+        },
+        {
+          "column": 525,
+          "status": "within",
+          "match": "AAindex1 #238",
+          "r": 0.9554,
+          "name": "AAindex1 #525"
+        },
+        {
+          "column": 526,
+          "status": "within",
+          "match": "AAindex1 #9",
+          "r": 0.965,
+          "name": "AAindex1 #526"
+        },
+        {
+          "column": 527,
+          "status": "within",
+          "match": "AAindex1 #9",
+          "r": 0.9658,
+          "name": "AAindex1 #527"
+        },
+        {
+          "column": 528,
+          "status": "within",
+          "match": "AAindex1 #9",
+          "r": 0.9688,
+          "name": "AAindex1 #528"
+        },
+        {
+          "column": 529,
+          "status": "within",
+          "match": "AAindex1 #251",
+          "r": 1.0,
+          "name": "AAindex1 #529"
+        },
+        {
+          "column": 530,
+          "status": "within",
+          "match": "AAindex1 #9",
+          "r": 0.9822,
+          "name": "AAindex1 #530"
+        },
+        {
+          "column": 531,
+          "status": "existing",
+          "match": "aux[664] MT-WT weight",
+          "r": 0.9871,
+          "name": "AAindex1 #531"
+        },
+        {
+          "column": 532,
+          "status": "existing",
+          "match": "aux[536] MT-WT FRI",
+          "r": 0.9895,
+          "name": "AAindex1 #532"
+        },
+        {
+          "column": 533,
+          "status": "existing",
+          "match": "aux[536] MT-WT FRI",
+          "r": 0.9864,
+          "name": "AAindex1 #533"
+        },
+        {
+          "column": 534,
+          "status": "existing",
+          "match": "aux[664] MT-WT weight",
+          "r": 0.9657,
+          "name": "AAindex1 #534"
+        },
+        {
+          "column": 535,
+          "status": "existing",
+          "match": "aux[664] MT-WT weight",
+          "r": 0.9726,
+          "name": "AAindex1 #535"
+        },
+        {
+          "column": 536,
+          "status": "kept",
+          "max_r_existing": 0.9177,
+          "name": "AAindex1 #536"
+        },
+        {
+          "column": 537,
+          "status": "existing",
+          "match": "aux[664] MT-WT weight",
+          "r": 0.9846,
+          "name": "AAindex1 #537"
+        },
+        {
+          "column": 538,
+          "status": "within",
+          "match": "AAindex1 #155",
+          "r": 0.953,
+          "name": "AAindex1 #538"
+        },
+        {
+          "column": 539,
+          "status": "kept",
+          "max_r_existing": 0.8917,
+          "name": "AAindex1 #539"
+        },
+        {
+          "column": 540,
+          "status": "kept",
+          "max_r_existing": 0.8236,
+          "name": "AAindex1 #540"
+        },
+        {
+          "column": 541,
+          "status": "kept",
+          "max_r_existing": 0.863,
+          "name": "AAindex1 #541"
+        },
+        {
+          "column": 542,
+          "status": "kept",
+          "max_r_existing": 0.5758,
+          "name": "AAindex1 #542"
+        },
+        {
+          "column": 543,
+          "status": "kept",
+          "max_r_existing": 0.921,
+          "name": "AAindex1 #543"
+        },
+        {
+          "column": 544,
+          "status": "existing",
+          "match": "aux[664] MT-WT weight",
+          "r": 0.9518,
+          "name": "AAindex1 #544"
+        },
+        {
+          "column": 545,
+          "status": "kept",
+          "max_r_existing": 0.9157,
+          "name": "AAindex1 #545"
+        },
+        {
+          "column": 546,
+          "status": "kept",
+          "max_r_existing": 0.9073,
+          "name": "AAindex1 #546"
+        },
+        {
+          "column": 547,
+          "status": "existing",
+          "match": "aux[664] MT-WT weight",
+          "r": 0.9905,
+          "name": "AAindex1 #547"
+        },
+        {
+          "column": 548,
+          "status": "kept",
+          "max_r_existing": 0.5393,
+          "name": "AAindex1 #548"
+        },
+        {
+          "column": 549,
+          "status": "kept",
+          "max_r_existing": 0.8394,
+          "name": "AAindex1 #549"
+        },
+        {
+          "column": 550,
+          "status": "kept",
+          "max_r_existing": 0.4259,
+          "name": "AAindex1 #550"
+        },
+        {
+          "column": 551,
+          "status": "within",
+          "match": "AAindex1 #549",
+          "r": 0.9555,
+          "name": "AAindex1 #551"
+        },
+        {
+          "column": 552,
+          "status": "kept",
+          "max_r_existing": 0.4848,
+          "name": "AAindex1 #552"
+        },
+        {
+          "column": 553,
+          "status": "kept",
+          "max_r_existing": 0.4387,
+          "name": "AAindex2 #0"
+        },
+        {
+          "column": 554,
+          "status": "kept",
+          "max_r_existing": 0.4649,
+          "name": "AAindex2 #1"
+        },
+        {
+          "column": 555,
+          "status": "within",
+          "match": "AAindex2 #1",
+          "r": 0.9744,
+          "name": "AAindex2 #2"
+        },
+        {
+          "column": 556,
+          "status": "kept",
+          "max_r_existing": 0.518,
+          "name": "AAindex2 #3"
+        },
+        {
+          "column": 557,
+          "status": "kept",
+          "max_r_existing": 0.2958,
+          "name": "AAindex2 #4"
+        },
+        {
+          "column": 558,
+          "status": "kept",
+          "max_r_existing": 0.4589,
+          "name": "AAindex2 #5"
+        },
+        {
+          "column": 559,
+          "status": "within",
+          "match": "AAindex2 #0",
+          "r": 0.9523,
+          "name": "AAindex2 #6"
+        },
+        {
+          "column": 560,
+          "status": "kept",
+          "max_r_existing": 0.3658,
+          "name": "AAindex2 #7"
+        },
+        {
+          "column": 561,
+          "status": "kept",
+          "max_r_existing": 0.2524,
+          "name": "AAindex2 #8"
+        },
+        {
+          "column": 562,
+          "status": "kept",
+          "max_r_existing": 0.4185,
+          "name": "AAindex2 #9"
+        },
+        {
+          "column": 563,
+          "status": "within",
+          "match": "AAindex2 #3",
+          "r": 0.9966,
+          "name": "AAindex2 #10"
+        },
+        {
+          "column": 564,
+          "status": "kept",
+          "max_r_existing": 0.4062,
+          "name": "AAindex2 #11"
+        },
+        {
+          "column": 565,
+          "status": "kept",
+          "max_r_existing": 0.5098,
+          "name": "AAindex2 #12"
+        },
+        {
+          "column": 566,
+          "status": "within",
+          "match": "AAindex2 #12",
+          "r": 0.9704,
+          "name": "AAindex2 #13"
+        },
+        {
+          "column": 567,
+          "status": "within",
+          "match": "AAindex2 #12",
+          "r": 0.9629,
+          "name": "AAindex2 #14"
+        },
+        {
+          "column": 568,
+          "status": "kept",
+          "max_r_existing": 0.4847,
+          "name": "AAindex2 #15"
+        },
+        {
+          "column": 569,
+          "status": "within",
+          "match": "AAindex2 #1",
+          "r": 0.9849,
+          "name": "AAindex2 #16"
+        },
+        {
+          "column": 570,
+          "status": "kept",
+          "max_r_existing": 0.3724,
+          "name": "AAindex2 #17"
+        },
+        {
+          "column": 571,
+          "status": "kept",
+          "max_r_existing": 0.3743,
+          "name": "AAindex2 #18"
+        },
+        {
+          "column": 572,
+          "status": "kept",
+          "max_r_existing": 0.4082,
+          "name": "AAindex2 #19"
+        },
+        {
+          "column": 573,
+          "status": "kept",
+          "max_r_existing": 0.4724,
+          "name": "AAindex2 #20"
+        },
+        {
+          "column": 574,
+          "status": "kept",
+          "max_r_existing": 0.4261,
+          "name": "AAindex2 #21"
+        },
+        {
+          "column": 575,
+          "status": "kept",
+          "max_r_existing": 0.4182,
+          "name": "AAindex2 #22"
+        },
+        {
+          "column": 576,
+          "status": "kept",
+          "max_r_existing": 0.3572,
+          "name": "AAindex2 #23"
+        },
+        {
+          "column": 577,
+          "status": "kept",
+          "max_r_existing": 0.3869,
+          "name": "AAindex2 #24"
+        },
+        {
+          "column": 578,
+          "status": "kept",
+          "max_r_existing": 0.3415,
+          "name": "AAindex2 #25"
+        },
+        {
+          "column": 579,
+          "status": "within",
+          "match": "AAindex2 #20",
+          "r": 0.9835,
+          "name": "AAindex2 #26"
+        },
+        {
+          "column": 580,
+          "status": "kept",
+          "max_r_existing": 0.4254,
+          "name": "AAindex2 #27"
+        },
+        {
+          "column": 581,
+          "status": "kept",
+          "max_r_existing": 0.4143,
+          "name": "AAindex2 #28"
+        },
+        {
+          "column": 582,
+          "status": "kept",
+          "max_r_existing": 0.4784,
+          "name": "AAindex2 #29"
+        },
+        {
+          "column": 583,
+          "status": "kept",
+          "max_r_existing": 0.3714,
+          "name": "AAindex2 #30"
+        },
+        {
+          "column": 584,
+          "status": "kept",
+          "max_r_existing": 0.3828,
+          "name": "AAindex2 #31"
+        },
+        {
+          "column": 585,
+          "status": "kept",
+          "max_r_existing": 0.4366,
+          "name": "AAindex2 #32"
+        },
+        {
+          "column": 586,
+          "status": "kept",
+          "max_r_existing": 0.3454,
+          "name": "AAindex2 #33"
+        },
+        {
+          "column": 587,
+          "status": "kept",
+          "max_r_existing": 0.2742,
+          "name": "AAindex2 #34"
+        },
+        {
+          "column": 588,
+          "status": "within",
+          "match": "AAindex2 #34",
+          "r": 0.9991,
+          "name": "AAindex2 #35"
+        },
+        {
+          "column": 589,
+          "status": "within",
+          "match": "AAindex2 #15",
+          "r": 0.9715,
+          "name": "AAindex2 #36"
+        },
+        {
+          "column": 590,
+          "status": "kept",
+          "max_r_existing": 0.528,
+          "name": "AAindex2 #37"
+        },
+        {
+          "column": 591,
+          "status": "kept",
+          "max_r_existing": 0.5802,
+          "name": "AAindex2 #38"
+        },
+        {
+          "column": 592,
+          "status": "kept",
+          "max_r_existing": 0.597,
+          "name": "AAindex2 #39"
+        },
+        {
+          "column": 593,
+          "status": "kept",
+          "max_r_existing": 0.4133,
+          "name": "AAindex2 #40"
+        },
+        {
+          "column": 594,
+          "status": "kept",
+          "max_r_existing": 0.4455,
+          "name": "AAindex2 #41"
+        },
+        {
+          "column": 595,
+          "status": "kept",
+          "max_r_existing": 0.3581,
+          "name": "AAindex2 #42"
+        },
+        {
+          "column": 596,
+          "status": "within",
+          "match": "AAindex2 #42",
+          "r": 0.9615,
+          "name": "AAindex2 #43"
+        },
+        {
+          "column": 597,
+          "status": "kept",
+          "max_r_existing": 0.5826,
+          "name": "AAindex2 #44"
+        },
+        {
+          "column": 598,
+          "status": "kept",
+          "max_r_existing": 0.4695,
+          "name": "AAindex2 #45"
+        },
+        {
+          "column": 599,
+          "status": "kept",
+          "max_r_existing": 0.396,
+          "name": "AAindex2 #46"
+        },
+        {
+          "column": 600,
+          "status": "kept",
+          "max_r_existing": 0.6371,
+          "name": "AAindex2 #47"
+        },
+        {
+          "column": 601,
+          "status": "kept",
+          "max_r_existing": 0.426,
+          "name": "AAindex2 #48"
+        },
+        {
+          "column": 602,
+          "status": "within",
+          "match": "AAindex2 #3",
+          "r": 0.9966,
+          "name": "AAindex2 #49"
+        },
+        {
+          "column": 603,
+          "status": "kept",
+          "max_r_existing": 0.2565,
+          "name": "AAindex2 #50"
+        },
+        {
+          "column": 604,
+          "status": "kept",
+          "max_r_existing": 0.3638,
+          "name": "AAindex2 #51"
+        },
+        {
+          "column": 605,
+          "status": "kept",
+          "max_r_existing": 0.4207,
+          "name": "AAindex2 #52"
+        },
+        {
+          "column": 606,
+          "status": "kept",
+          "max_r_existing": 0.4053,
+          "name": "AAindex2 #53"
+        },
+        {
+          "column": 607,
+          "status": "kept",
+          "max_r_existing": 0.3572,
+          "name": "AAindex2 #54"
+        },
+        {
+          "column": 608,
+          "status": "kept",
+          "max_r_existing": 0.3967,
+          "name": "AAindex2 #55"
+        },
+        {
+          "column": 609,
+          "status": "kept",
+          "max_r_existing": 0.3462,
+          "name": "AAindex2 #56"
+        },
+        {
+          "column": 610,
+          "status": "kept",
+          "max_r_existing": 0.3859,
+          "name": "AAindex2 #57"
+        },
+        {
+          "column": 611,
+          "status": "kept",
+          "max_r_existing": 0.3756,
+          "name": "AAindex2 #58"
+        },
+        {
+          "column": 612,
+          "status": "within",
+          "match": "AAindex2 #55",
+          "r": 0.9731,
+          "name": "AAindex2 #59"
+        },
+        {
+          "column": 613,
+          "status": "within",
+          "match": "AAindex2 #52",
+          "r": 0.9539,
+          "name": "AAindex2 #60"
+        },
+        {
+          "column": 614,
+          "status": "within",
+          "match": "AAindex2 #53",
+          "r": 0.9571,
+          "name": "AAindex2 #61"
+        },
+        {
+          "column": 615,
+          "status": "kept",
+          "max_r_existing": 0.4447,
+          "name": "AAindex2 #62"
+        },
+        {
+          "column": 616,
+          "status": "kept",
+          "max_r_existing": 0.4112,
+          "name": "AAindex2 #63"
+        },
+        {
+          "column": 617,
+          "status": "within",
+          "match": "AAindex2 #62",
+          "r": 0.9641,
+          "name": "AAindex2 #64"
+        },
+        {
+          "column": 618,
+          "status": "kept",
+          "max_r_existing": 0.3677,
+          "name": "AAindex2 #65"
+        },
+        {
+          "column": 619,
+          "status": "kept",
+          "max_r_existing": 0.4253,
+          "name": "AAindex2 #66"
+        },
+        {
+          "column": 620,
+          "status": "kept",
+          "max_r_existing": 0.4008,
+          "name": "AAindex2 #67"
+        },
+        {
+          "column": 621,
+          "status": "kept",
+          "max_r_existing": 0.5056,
+          "name": "AAindex2 #68"
+        },
+        {
+          "column": 622,
+          "status": "kept",
+          "max_r_existing": 0.432,
+          "name": "AAindex2 #69"
+        },
+        {
+          "column": 623,
+          "status": "kept",
+          "max_r_existing": 0.4243,
+          "name": "AAindex2 #70"
+        },
+        {
+          "column": 624,
+          "status": "kept",
+          "max_r_existing": 0.485,
+          "name": "AAindex2 #71"
+        },
+        {
+          "column": 625,
+          "status": "within",
+          "match": "AAindex2 #71",
+          "r": 0.9863,
+          "name": "AAindex2 #72"
+        },
+        {
+          "column": 626,
+          "status": "kept",
+          "max_r_existing": 0.7952,
+          "name": "AAindex2 #73"
+        },
+        {
+          "column": 627,
+          "status": "kept",
+          "max_r_existing": 0.4099,
+          "name": "AAindex2 #74"
+        },
+        {
+          "column": 628,
+          "status": "kept",
+          "max_r_existing": 0.5832,
+          "name": "AAindex2 #75"
+        },
+        {
+          "column": 629,
+          "status": "kept",
+          "max_r_existing": 0.4953,
+          "name": "AAindex2 #76"
+        },
+        {
+          "column": 630,
+          "status": "kept",
+          "max_r_existing": 0.3625,
+          "name": "AAindex2 #77"
+        },
+        {
+          "column": 631,
+          "status": "within",
+          "match": "AAindex2 #0",
+          "r": 0.9727,
+          "name": "AAindex2 #78"
+        },
+        {
+          "column": 632,
+          "status": "within",
+          "match": "AAindex2 #12",
+          "r": 0.9752,
+          "name": "AAindex2 #79"
+        },
+        {
+          "column": 633,
+          "status": "kept",
+          "max_r_existing": 0.4737,
+          "name": "AAindex2 #80"
+        },
+        {
+          "column": 634,
+          "status": "kept",
+          "max_r_existing": 0.4025,
+          "name": "AAindex2 #81"
+        },
+        {
+          "column": 635,
+          "status": "kept",
+          "max_r_existing": 0.2182,
+          "name": "AAindex2 #82"
+        },
+        {
+          "column": 636,
+          "status": "kept",
+          "max_r_existing": 0.4868,
+          "name": "AAindex2 #83"
+        },
+        {
+          "column": 637,
+          "status": "kept",
+          "max_r_existing": 0.4231,
+          "name": "AAindex2 #84"
+        },
+        {
+          "column": 638,
+          "status": "kept",
+          "max_r_existing": 0.3291,
+          "name": "AAindex2 #85"
+        },
+        {
+          "column": 639,
+          "status": "within",
+          "match": "AAindex2 #12",
+          "r": 0.965,
+          "name": "AAindex2 #86"
+        },
+        {
+          "column": 640,
+          "status": "kept",
+          "max_r_existing": 0.4671,
+          "name": "AAindex2 #87"
+        },
+        {
+          "column": 641,
+          "status": "kept",
+          "max_r_existing": 0.62,
+          "name": "AAindex2 #88"
+        },
+        {
+          "column": 642,
+          "status": "within",
+          "match": "AAindex2 #3",
+          "r": 0.9776,
+          "name": "AAindex2 #89"
+        },
+        {
+          "column": 643,
+          "status": "within",
+          "match": "AAindex2 #3",
+          "r": 0.9832,
+          "name": "AAindex2 #90"
+        },
+        {
+          "column": 644,
+          "status": "kept",
+          "max_r_existing": 0.5104,
+          "name": "AAindex2 #91"
+        },
+        {
+          "column": 645,
+          "status": "kept",
+          "max_r_existing": 0.8726,
+          "name": "net rotamer flexibility"
+        }
+      ]
+    },
+    "strctx": {
+      "candidates": 52,
+      "kept": 46,
+      "existing": 0,
+      "within": 6,
+      "constant": 0,
+      "columns": [
+        {
+          "column": 0,
+          "status": "kept",
+          "max_r_existing": 0.7261,
+          "name": "DSSP accessibility"
+        },
+        {
+          "column": 1,
+          "status": "kept",
+          "max_r_existing": 0.6525,
+          "name": "DSSP phi"
+        },
+        {
+          "column": 2,
+          "status": "kept",
+          "max_r_existing": 0.754,
+          "name": "DSSP psi"
+        },
+        {
+          "column": 3,
+          "status": "kept",
+          "max_r_existing": 0.5097,
+          "name": "SS composition H"
+        },
+        {
+          "column": 4,
+          "status": "kept",
+          "max_r_existing": 0.4008,
+          "name": "SS composition B"
+        },
+        {
+          "column": 5,
+          "status": "kept",
+          "max_r_existing": 0.4625,
+          "name": "SS composition E"
+        },
+        {
+          "column": 6,
+          "status": "kept",
+          "max_r_existing": 0.3647,
+          "name": "SS composition G"
+        },
+        {
+          "column": 7,
+          "status": "kept",
+          "max_r_existing": 0.3993,
+          "name": "SS composition T"
+        },
+        {
+          "column": 8,
+          "status": "kept",
+          "max_r_existing": 0.2867,
+          "name": "SS composition S"
+        },
+        {
+          "column": 9,
+          "status": "kept",
+          "max_r_existing": 0.6194,
+          "name": "AAindex3 contacts #0"
+        },
+        {
+          "column": 10,
+          "status": "kept",
+          "max_r_existing": 0.5329,
+          "name": "AAindex3 contacts #1"
+        },
+        {
+          "column": 11,
+          "status": "kept",
+          "max_r_existing": 0.2334,
+          "name": "AAindex3 contacts #2"
+        },
+        {
+          "column": 12,
+          "status": "kept",
+          "max_r_existing": 0.6422,
+          "name": "AAindex3 contacts #3"
+        },
+        {
+          "column": 13,
+          "status": "kept",
+          "max_r_existing": 0.1739,
+          "name": "AAindex3 contacts #4"
+        },
+        {
+          "column": 14,
+          "status": "kept",
+          "max_r_existing": 0.353,
+          "name": "AAindex3 contacts #5"
+        },
+        {
+          "column": 15,
+          "status": "kept",
+          "max_r_existing": 0.6323,
+          "name": "AAindex3 contacts #6"
+        },
+        {
+          "column": 16,
+          "status": "kept",
+          "max_r_existing": 0.7175,
+          "name": "AAindex3 contacts #7"
+        },
+        {
+          "column": 17,
+          "status": "kept",
+          "max_r_existing": 0.175,
+          "name": "AAindex3 contacts #8"
+        },
+        {
+          "column": 18,
+          "status": "within",
+          "match": "AAindex3 contacts #7",
+          "r": 0.9725,
+          "name": "AAindex3 contacts #9"
+        },
+        {
+          "column": 19,
+          "status": "kept",
+          "max_r_existing": 0.2042,
+          "name": "AAindex3 contacts #10"
+        },
+        {
+          "column": 20,
+          "status": "kept",
+          "max_r_existing": 0.5531,
+          "name": "AAindex3 contacts #11"
+        },
+        {
+          "column": 21,
+          "status": "kept",
+          "max_r_existing": 0.6752,
+          "name": "AAindex3 contacts #12"
+        },
+        {
+          "column": 22,
+          "status": "within",
+          "match": "AAindex3 contacts #10",
+          "r": 0.9946,
+          "name": "AAindex3 contacts #13"
+        },
+        {
+          "column": 23,
+          "status": "within",
+          "match": "AAindex3 contacts #7",
+          "r": 0.9665,
+          "name": "AAindex3 contacts #14"
+        },
+        {
+          "column": 24,
+          "status": "kept",
+          "max_r_existing": 0.5896,
+          "name": "AAindex3 contacts #15"
+        },
+        {
+          "column": 25,
+          "status": "kept",
+          "max_r_existing": 0.1901,
+          "name": "AAindex3 contacts #16"
+        },
+        {
+          "column": 26,
+          "status": "kept",
+          "max_r_existing": 0.7079,
+          "name": "AAindex3 contacts #17"
+        },
+        {
+          "column": 27,
+          "status": "kept",
+          "max_r_existing": 0.6031,
+          "name": "AAindex3 contacts #18"
+        },
+        {
+          "column": 28,
+          "status": "kept",
+          "max_r_existing": 0.4523,
+          "name": "AAindex3 contacts #19"
+        },
+        {
+          "column": 29,
+          "status": "kept",
+          "max_r_existing": 0.5644,
+          "name": "AAindex3 contacts #20"
+        },
+        {
+          "column": 30,
+          "status": "kept",
+          "max_r_existing": 0.386,
+          "name": "AAindex3 contacts #21"
+        },
+        {
+          "column": 31,
+          "status": "kept",
+          "max_r_existing": 0.7337,
+          "name": "AAindex3 contacts #22"
+        },
+        {
+          "column": 32,
+          "status": "within",
+          "match": "AAindex3 contacts #22",
+          "r": 0.9639,
+          "name": "AAindex3 contacts #23"
+        },
+        {
+          "column": 33,
+          "status": "kept",
+          "max_r_existing": 0.7443,
+          "name": "AAindex3 contacts #24"
+        },
+        {
+          "column": 34,
+          "status": "kept",
+          "max_r_existing": 0.5962,
+          "name": "AAindex3 contacts #25"
+        },
+        {
+          "column": 35,
+          "status": "kept",
+          "max_r_existing": 0.6146,
+          "name": "AAindex3 contacts #26"
+        },
+        {
+          "column": 36,
+          "status": "kept",
+          "max_r_existing": 0.7317,
+          "name": "AAindex3 contacts #27"
+        },
+        {
+          "column": 37,
+          "status": "kept",
+          "max_r_existing": 0.7813,
+          "name": "AAindex3 contacts #28"
+        },
+        {
+          "column": 38,
+          "status": "kept",
+          "max_r_existing": 0.8422,
+          "name": "AAindex3 contacts #29"
+        },
+        {
+          "column": 39,
+          "status": "kept",
+          "max_r_existing": 0.79,
+          "name": "AAindex3 contacts #30"
+        },
+        {
+          "column": 40,
+          "status": "kept",
+          "max_r_existing": 0.2758,
+          "name": "AAindex3 contacts #31"
+        },
+        {
+          "column": 41,
+          "status": "kept",
+          "max_r_existing": 0.2961,
+          "name": "AAindex3 contacts #32"
+        },
+        {
+          "column": 42,
+          "status": "kept",
+          "max_r_existing": 0.214,
+          "name": "AAindex3 contacts #33"
+        },
+        {
+          "column": 43,
+          "status": "kept",
+          "max_r_existing": 0.1813,
+          "name": "AAindex3 contacts #34"
+        },
+        {
+          "column": 44,
+          "status": "kept",
+          "max_r_existing": 0.1451,
+          "name": "AAindex3 contacts #35"
+        },
+        {
+          "column": 45,
+          "status": "kept",
+          "max_r_existing": 0.3214,
+          "name": "AAindex3 contacts #36"
+        },
+        {
+          "column": 46,
+          "status": "kept",
+          "max_r_existing": 0.8077,
+          "name": "AAindex3 contacts #37"
+        },
+        {
+          "column": 47,
+          "status": "kept",
+          "max_r_existing": 0.6606,
+          "name": "AAindex3 contacts #38"
+        },
+        {
+          "column": 48,
+          "status": "within",
+          "match": "AAindex3 contacts #37",
+          "r": 0.9579,
+          "name": "AAindex3 contacts #39"
+        },
+        {
+          "column": 49,
+          "status": "within",
+          "match": "AAindex3 contacts #37",
+          "r": 0.9532,
+          "name": "AAindex3 contacts #40"
+        },
+        {
+          "column": 50,
+          "status": "kept",
+          "max_r_existing": 0.8006,
+          "name": "AAindex3 contacts #41"
+        },
+        {
+          "column": 51,
+          "status": "kept",
+          "max_r_existing": 0.7125,
+          "name": "AAindex3 contacts #42"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "S571",
+  "task": "melting_temperature",
+  "source": "Same paper and repository, data/dTm/S571.csv, downloaded 2026-10-22 (272,349 bytes, sha256 cad1a416cc0e6873e524398eef40dd398152d38c7db65feb05f351c99aec34a8). 571 mutations of 37 proteins, the benchmark test set for dTm: <=25% identity to S1626 and to S4346, no PDB id and no wild-type sequence shared with S4346 (checked). Its further columns hold the predictions of GeoDTm-Seq, GeoDTm-3D, AUTO-MUTE and HoTMuSiC, used for the comparison table, never as features. 1LRP and 1XAS hold only C-alpha atoms (deposited 1987 and 1994); the agent replaces them with the AlphaFold models of the accessions in their own DBREF records and records the substitution in the preparation report.",
+  "table": "data/external/GeoStab_dTm/download/S571.csv",
+  "header": true,
+  "delimiter": ",",
+  "columns": {
+    "label": "dTm"
+  },
+  "fields": {
+    "from": "name",
+    "pattern": "^rcsb_(?P<protein>[0-9A-Za-z]{4})_(?P<chain>[A-Za-z0-9]+)_(?P<wt>[A-Z])(?P<position>-?\\d+)(?P<mt>[A-Z])_(?P<ph>[\\d.]+)$"
+  },
+  "numbering": "author",
+  "label": {
+    "name": "dTm",
+    "unit": "degrees C",
+    "sign": "negative_is_destabilizing",
+    "type": "regression"
+  },
+  "structures": {
+    "source": "pdb",
+    "dir": "data/external/GeoStab_dTm/pdb"
+  },
+  "role": "test"
+}

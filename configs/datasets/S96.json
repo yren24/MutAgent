@@ -1,0 +1,15 @@
+{
+  "name": "S96",
+  "task": "stability",
+  "source": "Savojardo et al., DDGun web server, Nucleic Acids Res 2022 (gkac325), supplementary ddgun-preds/predictions-s96.txt; ProTherm 2021, <25% identity to S2648",
+  "table": "data/external/S96/tables/ddgun-preds/predictions-s96.txt",
+  "header": false,
+  "delimiter": "\t",
+  "columns": {"protein": 0, "chain": 1, "mutation": 2, "label": 3},
+  "ph_lookup": {"table": "data/external/S669/S669.txt", "key_columns": [0, 2, 3, 4, 5], "value_column": 6},
+  "default_ph": "7.0",
+  "numbering": "author",
+  "label": {"name": "ddG", "unit": "kcal/mol", "sign": "negative_is_destabilizing", "type": "regression"},
+  "structures": {"source": "pdb", "dir": "data/external/S96/pdb"},
+  "role": "test"
+}

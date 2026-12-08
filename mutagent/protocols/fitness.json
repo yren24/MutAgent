@@ -1,0 +1,80 @@
+{
+  "task": "fitness",
+  "note": "Deep mutational scans from ProteinGym. One assay is one protein scanned position by position, which changes two things and nothing else. The metric is Spearman's rho, because the assays are monotone but far from linear (many inactive variants sit at the floor) and because the published supervised benchmark ranks on it. The two scenarios are two ways of holding out the same protein: 'cluster' holds out whole positions, so a test mutation sits where the model was never fitted, and 'random' holds out mutations at positions it has already seen. Everything else follows the stability task.",
+  "metric": "spearman",
+  "selection_rule": "families are chosen on grouped inner CV of the training rows only (mutated positions for the unseen-position scenario, random folds for the seen-position one); at each step the family with the largest gain per measured CPU second is added, provided the 95% group-bootstrap CI of its gain excludes 0",
+  "score_weight_cap": {
+    "note": "not used: the cap stops one heavily mutated protein from deciding a fold's score, and an assay is one protein, so capping would weight every row the same way."
+  },
+  "featurize": {
+    "families": [
+      "esm",
+      "saafec",
+      "ph",
+      "pl",
+      "auxphys2",
+      "strctx",
+      "pssmsp"
+    ]
+  },
+  "selection": {
+    "run_name": "fitness",
+    "levels": [
+      {
+        "level": "category",
+        "candidates": [
+          "pretrained",
+          "topology",
+          "aux_agent"
+        ]
+      },
+      {
+        "level": "family",
+        "candidates": [
+          "esm",
+          "saafec",
+          "ph",
+          "pl",
+          "auxphys2",
+          "strctx",
+          "pssmsp"
+        ]
+      }
+    ],
+    "evaluator": "refit",
+    "learner": "gbt",
+    "criterion": "ratio",
+    "splits": [
+      "cluster",
+      "random"
+    ],
+    "stop_rules": [
+      "ci"
+    ],
+    "repeats": 10,
+    "outer_k": 5,
+    "recost": "mutagent/knowledge/costs.json",
+    "costs_have_estimates": true,
+    "costs": "mutagent/knowledge/costs.json"
+  },
+  "validation": {
+    "from": {
+      "level": "family",
+      "stop_rule": "ci"
+    },
+    "threshold": 0.5,
+    "interchangeable": {},
+    "baselines": [
+      [
+        "esm",
+        "saafec"
+      ]
+    ],
+    "repeats": 10,
+    "out_dir": "output/fitness/validation",
+    "level_rule": "value",
+    "interchangeable_note": "no family is declared a stand-in for another: every family is its own unit and has to reach the selection-frequency threshold on its own."
+  },
+  "frozen_rules": "the rule set fixed on the stability task and applied here unchanged: seven candidate families, selection by gain per measured CPU second at both levels, the choice between the two levels made the same way (the more expensive recommendation has to show a paired 95% CI above 0), no interchangeable groups, and a theory technique card dropped when its measured change on the training rows is negative. Two settings follow from the data: Spearman in place of Pearson, and position groups in place of sequence-identity clusters. Nothing here was tuned on any test fold.",
+  "comparison": "ProteinGym's supervised benchmark reports Spearman per assay for eleven methods (ProteinNPT, Kermut, One-Hot Encodings, ESM-1v / MSA Transformer / Tranception embeddings, and DeepSequence / ESM-1v / MSA_Transformer / TranceptEVE / Tranception each with one-hot encodings) under its own prescribed folds, which ship with the data as fold_random_5, fold_modulo_5 and fold_contiguous_5. Selection here uses this protocol's own repeated folds; those prescribed folds are for the validation stage, where our out-of-fold predictions are scored on exactly the rows and splits the eleven were scored on."
+}

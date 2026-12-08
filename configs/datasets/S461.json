@@ -1,0 +1,15 @@
+{
+  "name": "S461",
+  "task": "stability",
+  "source": "Martin-Hernandez et al., Bioinformatics 2023 (KORPM), github.com/chaconlab/korpm S461.txt; curated subset of S669",
+  "table": "data/external/S461/S461.txt",
+  "header": false,
+  "delimiter": "whitespace",
+  "columns": {"protein": 0, "mutation": 1, "label": 2},
+  "mutation_format": "wt_chain_pos_mt",
+  "ph_lookup": {"table": "data/external/S669/S669.txt", "key_columns": [0, 2, 3, 4, 5], "value_column": 6},
+  "numbering": "author",
+  "label": {"name": "ddG", "unit": "kcal/mol", "sign": "negative_is_destabilizing", "type": "regression"},
+  "structures": {"source": "pdb", "dir": "data/external/S669/pdb"},
+  "role": "test"
+}

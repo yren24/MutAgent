@@ -1,0 +1,76 @@
+{
+  "task": "melting_temperature",
+  "note": "dTm regression (degrees C) on agent-prepared datasets, with the families, selection and validation settings of the stability task, so that the two tasks are comparable.",
+  "selection_rule": "families are chosen on grouped inner CV of the training rows only (40% sequence-identity clusters for new proteins, random folds for seen proteins); at each step the family with the largest gain per measured CPU second is added, provided the 95% group-bootstrap CI of its gain excludes 0",
+  "featurize": {
+    "families": [
+      "esm",
+      "saafec",
+      "ph",
+      "pl",
+      "auxphys2",
+      "strctx",
+      "pssmwt",
+      "pssmsp"
+    ]
+  },
+  "selection": {
+    "run_name": "melting_temperature",
+    "levels": [
+      {
+        "level": "category",
+        "candidates": [
+          "pretrained",
+          "topology",
+          "aux_agent"
+        ]
+      },
+      {
+        "level": "family",
+        "candidates": [
+          "esm",
+          "saafec",
+          "ph",
+          "pl",
+          "auxphys2",
+          "strctx",
+          "pssmsp"
+        ]
+      }
+    ],
+    "evaluator": "refit",
+    "learner": "gbt",
+    "criterion": "ratio",
+    "splits": [
+      "cluster",
+      "random"
+    ],
+    "stop_rules": [
+      "ci"
+    ],
+    "repeats": 10,
+    "outer_k": 5,
+    "recost": "mutagent/knowledge/costs.json",
+    "costs_have_estimates": true,
+    "costs": "mutagent/knowledge/costs.json"
+  },
+  "validation": {
+    "from": {
+      "level": "family",
+      "stop_rule": "ci"
+    },
+    "threshold": 0.5,
+    "interchangeable": {},
+    "baselines": [
+      [
+        "esm",
+        "saafec"
+      ]
+    ],
+    "repeats": 10,
+    "out_dir": "output/melting_temperature/validation",
+    "level_rule": "value",
+    "interchangeable_note": "no family is declared a stand-in for another: every family is its own unit and has to reach the selection-frequency threshold on its own."
+  },
+  "frozen_rules": "the rule set fixed on the stability task and applied here unchanged: seven candidate families, selection by gain per measured CPU second at both levels, the choice between the two levels made the same way (the more expensive recommendation has to show a paired 95% CI above 0), no interchangeable groups, and a theory technique card dropped when its measured change on the training rows is negative. Nothing here was tuned on this task's test set."
+}

@@ -1,0 +1,26 @@
+# Python and editors
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.DS_Store
+.vscode/
+.idea/
+
+# run outputs: agent state and reports, job outputs and logs, task lists copied next to the jobs
+/runs/
+/logs/
+jobs/output/
+jobs/logs/
+jobs/*_tasks_*.txt
+
+# external code, models and environments placed into jobs/ (docs/environment.md)
+jobs/lap_code/
+jobs/topology_code/
+jobs/bin_jackal/
+jobs/envs/
+jobs/third_party/
+jobs/saafec-stair/
+
+# downloaded data (data/README.md)
+data/external/

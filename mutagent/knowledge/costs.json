@@ -1,0 +1,301 @@
+{
+  "unit": "CPU seconds per mutation, computed from scratch for that mutation (per-protein steps not amortized)",
+  "categories": {
+    "pretrained": [
+      "esm",
+      "saafec"
+    ],
+    "topology": [
+      "ph",
+      "pl"
+    ],
+    "aux_agent": [
+      "auxphys2",
+      "pssmsp",
+      "strctx"
+    ]
+  },
+  "category_notes": {
+    "aux_agent": "physicochemical, structural-context and conservation families; pssmwt is not a member: its UniRef50 PSI-BLAST costs 351 s per protein for the same ten columns the Swiss-Prot search gives in seconds",
+    "topology": "persistent homology and the persistent Laplacian; lapfix, ca, fprc and eic keep their measured costs but are not candidates"
+  },
+  "steps": {
+    "mt_structure": {
+      "cost": 0.8020784435793757,
+      "measured": true,
+      "note": "measured on Intel Skylake nodes: median over 20 mutations of the median over 3 replicates of its per-mutation sum of mt_structure (canet part), one CPU core (0.54-20.75 s; CPU time median 0.79 s; max/min across replicates median 1.04)"
+    },
+    "pqr": {
+      "cost": 2.141620851121843,
+      "measured": true,
+      "note": "measured on Intel Skylake nodes: median over 20 mutations of the median over 3 replicates of its per-mutation sum of pqr, structure_load (canet part), one CPU core (1.50-7.84 s; CPU time median 2.06 s; max/min across replicates median 1.06)"
+    },
+    "foldseek": {
+      "cost": 0.02362995222210884,
+      "measured": true,
+      "note": "measured on Intel Skylake nodes: median over 20 mutations of the median over 3 replicates of its per-mutation sum of foldseek (saafec part), one CPU core (0.00-0.04 s; CPU time median 0.01 s; max/min across replicates median 2.01)"
+    },
+    "psiblast_wt_uniref50": {
+      "cost": 351.0,
+      "measured": true,
+      "note": "one WT-only PSI-BLAST per protein on UniRef50 (3 iterations, E 5000): median of 3 proteins, 240-584 s"
+    },
+    "psiblast_wt_swissprot": {
+      "cost": 6.890244084410369,
+      "measured": true,
+      "note": "measured on Intel Skylake nodes: median over 20 mutations of the median over 3 replicates of its per-mutation sum of psiblast_wt_swissprot (pssm_search part), one CPU core (3.04-14.70 s; CPU time median 6.35 s; max/min across replicates median 1.07)"
+    }
+  },
+  "families": [
+    {
+      "name": "auxphys",
+      "cost": 0.7471694713458419,
+      "prerequisites": [
+        "mt_structure",
+        "pqr"
+      ],
+      "group": "aux",
+      "measured": true,
+      "note": "measured: median of 20 runs on one CPU core (0.07-8.94 s)"
+    },
+    {
+      "name": "auxphys2",
+      "cost": 4.68922777287662,
+      "prerequisites": [
+        "mt_structure",
+        "pqr"
+      ],
+      "measured": true,
+      "note": "measured on Intel Skylake nodes: median over 19 mutations of the median over 3 replicates of its per-mutation sum of auxphys2_propka, auxphys, auxphys2_assemble, auxphys2_dssp, auxphys2_extra (auxphys2 part), one CPU core (4.13-17.70 s; CPU time median 4.64 s; max/min across replicates median 1.05); 1KDX row 1446 not computed (propka3 stopped after 600 s)"
+    },
+    {
+      "name": "lapfix",
+      "cost": 2.320445272605866,
+      "prerequisites": [
+        "mt_structure",
+        "pqr"
+      ],
+      "group": "lap",
+      "measured": true,
+      "note": "measured: median of 20 runs on one CPU core (0.25-5.46 s)"
+    },
+    {
+      "name": "esm",
+      "cost": 3.6937921470962465,
+      "prerequisites": [],
+      "measured": true,
+      "note": "measured on Intel Skylake nodes: median over 20 mutations of the median over 3 replicates of its per-mutation sum of esm (esm part), one CPU core (1.74-12.07 s; CPU time median 3.68 s; max/min across replicates median 1.20)"
+    },
+    {
+      "name": "saafec",
+      "cost": 2.1533396020531654,
+      "prerequisites": [
+        "foldseek"
+      ],
+      "measured": true,
+      "note": "measured on Intel Skylake nodes: median over 20 mutations of the median over 3 replicates of its per-mutation sum of saprot, proteinmpnn, saafec_assemble (saafec part), one CPU core (1.00-8.72 s; CPU time median 2.14 s; max/min across replicates median 1.25)"
+    },
+    {
+      "name": "ph",
+      "cost": 0.34904768597334623,
+      "prerequisites": [
+        "mt_structure",
+        "pqr"
+      ],
+      "measured": true,
+      "note": "measured on Intel Skylake nodes: median over 20 mutations of the median over 3 replicates of its per-mutation sum of ph (topology part), one CPU core (0.10-0.75 s; CPU time median 0.35 s; max/min across replicates median 1.10)"
+    },
+    {
+      "name": "pl",
+      "cost": 0.45591583102941513,
+      "prerequisites": [
+        "mt_structure",
+        "pqr"
+      ],
+      "measured": true,
+      "note": "measured on Intel Skylake nodes: median over 20 mutations of the median over 3 replicates of its per-mutation sum of pl (topology part), one CPU core (0.15-0.92 s; CPU time median 0.45 s; max/min across replicates median 1.18)"
+    },
+    {
+      "name": "ca",
+      "cost": 0.1309162206016481,
+      "prerequisites": [
+        "mt_structure",
+        "pqr"
+      ],
+      "measured": true,
+      "note": "measured: median of 20 runs on one CPU core (0.03-0.49 s)"
+    },
+    {
+      "name": "fprc",
+      "cost": 0.2978791780769825,
+      "prerequisites": [
+        "mt_structure",
+        "pqr"
+      ],
+      "measured": true,
+      "note": "measured: median of 20 runs on one CPU core (0.18-0.64 s)"
+    },
+    {
+      "name": "eic",
+      "cost": 0.6532585211098194,
+      "prerequisites": [
+        "mt_structure",
+        "pqr"
+      ],
+      "measured": true,
+      "note": "measured: median of 20 runs on one CPU core (0.49-0.97 s)"
+    },
+    {
+      "name": "strctx",
+      "cost": 1.6982951308600605,
+      "prerequisites": [],
+      "measured": true,
+      "note": "measured on Intel Skylake nodes: median over 20 mutations of the median over 3 replicates of its per-mutation sum of strctx_dssp, strctx_contacts (strctx part), one CPU core (1.56-1.85 s; CPU time median 1.66 s; max/min across replicates median 1.14)"
+    },
+    {
+      "name": "pssmwt",
+      "cost": 0.05,
+      "prerequisites": [
+        "psiblast_wt_uniref50"
+      ],
+      "group": "aux",
+      "measured": false,
+      "note": "10 site columns of the WT PSSM (UniRef50); WT-only search"
+    },
+    {
+      "name": "pssmsp",
+      "cost": 0.013368917163461447,
+      "prerequisites": [
+        "psiblast_wt_swissprot"
+      ],
+      "measured": true,
+      "note": "measured on Intel Skylake nodes: median over 20 mutations of the median over 3 replicates of its per-mutation sum of pssmsp (pssmsp part), one CPU core (0.00-0.21 s; CPU time median 0.01 s; max/min across replicates median 1.27)"
+    }
+  ],
+  "measurement_notes": "Every candidate family (esm, saafec, ph, pl, auxphys2, strctx, pssmsp) and every shared step they need (mt_structure, pqr, foldseek, psiblast_wt_swissprot) was timed in one campaign on the same 20 S2648 mutations, three replicates on Intel Skylake nodes, one CPU core; ESM-2 was timed directly (fair-esm, as in featurize.py). Families that are not candidates keep single-replicate timings on the same mutations.",
+  "measurement_summary": {
+    "mt_structure": {
+      "cost": 0.8020784435793757,
+      "n": 20,
+      "range": [
+        0.5425608484074473,
+        20.750109979882836
+      ],
+      "cpu": 0.7863630000000024,
+      "replicate_spread_median": 1.0422736760080453,
+      "failed": []
+    },
+    "pqr": {
+      "cost": 2.141620851121843,
+      "n": 20,
+      "range": [
+        1.4984336700290442,
+        7.838047511875629
+      ],
+      "cpu": 2.0619739999999975,
+      "replicate_spread_median": 1.0620206913521733,
+      "failed": []
+    },
+    "foldseek": {
+      "cost": 0.02362995222210884,
+      "n": 20,
+      "range": [
+        0.004350829869508743,
+        0.038371359929442406
+      ],
+      "cpu": 0.009923499999993979,
+      "replicate_spread_median": 2.0107078512238705,
+      "failed": []
+    },
+    "psiblast_wt_swissprot": {
+      "cost": 6.890244084410369,
+      "n": 20,
+      "range": [
+        3.038443203084171,
+        14.695989047177136
+      ],
+      "cpu": 6.346725500000009,
+      "replicate_spread_median": 1.0708479602065695,
+      "failed": []
+    },
+    "esm": {
+      "cost": 3.6937921470962465,
+      "n": 20,
+      "range": [
+        1.7374830432236195,
+        12.065656911581755
+      ],
+      "cpu": 3.678467000000005,
+      "replicate_spread_median": 1.1972618088952358,
+      "failed": []
+    },
+    "saafec": {
+      "cost": 2.1533396020531654,
+      "n": 20,
+      "range": [
+        1.0029266057536006,
+        8.717760317027569
+      ],
+      "cpu": 2.142939000000002,
+      "replicate_spread_median": 1.2515420170829656,
+      "failed": []
+    },
+    "ph": {
+      "cost": 0.34904768597334623,
+      "n": 20,
+      "range": [
+        0.10047274548560381,
+        0.7473168661817908
+      ],
+      "cpu": 0.34760150000000145,
+      "replicate_spread_median": 1.0991021740652882,
+      "failed": []
+    },
+    "pl": {
+      "cost": 0.45591583102941513,
+      "n": 20,
+      "range": [
+        0.15350083261728287,
+        0.9234515251591802
+      ],
+      "cpu": 0.4536214999999988,
+      "replicate_spread_median": 1.1810569155160477,
+      "failed": []
+    },
+    "auxphys2": {
+      "cost": 4.68922777287662,
+      "n": 19,
+      "range": [
+        4.128428262658417,
+        17.69707773067057
+      ],
+      "cpu": 4.635082000000352,
+      "replicate_spread_median": 1.050670759614125,
+      "failed": [
+        "1KDX row 1446: propka3 stopped after 600 s"
+      ]
+    },
+    "strctx": {
+      "cost": 1.6982951308600605,
+      "n": 20,
+      "range": [
+        1.5636354945600033,
+        1.847036499530077
+      ],
+      "cpu": 1.658700500000001,
+      "replicate_spread_median": 1.1382218442044953,
+      "failed": []
+    },
+    "pssmsp": {
+      "cost": 0.013368917163461447,
+      "n": 20,
+      "range": [
+        0.0013815956190228462,
+        0.20963161904364824
+      ],
+      "cpu": 0.011888500000000024,
+      "replicate_spread_median": 1.2709760983125573,
+      "failed": []
+    }
+  }
+}

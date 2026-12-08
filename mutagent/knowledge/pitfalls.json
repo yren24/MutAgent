@@ -1,0 +1,173 @@
+[
+  {
+    "id": "numbering",
+    "title": "Sequence, author and model residue numbering disagree",
+    "description": "63 of 132 S2648 proteins were dropped because the table used full-sequence positions while the structure used observed residues; insertion codes (1LVE 27B/27C/27D) were labelled Q27 in the official SAAFEC-STAIR table.",
+    "check": "mapping",
+    "first_seen": "S2648",
+    "fix": "map author resid + insertion code to model index and verify the wild-type residue",
+    "valid": true,
+    "detect": "qc.check_mapping (wild-type mismatches, unmapped rows)",
+    "repair": "repair.find_offset; author resid + insertion code mapping",
+    "verify": "100% wild-type match on the mapped rows; labels unchanged"
+  },
+  {
+    "id": "missing_backbone",
+    "title": "Residues without N/CA/C shift model indices",
+    "description": "Foldseek and ProteinMPNN skip residues lacking backbone atoms (1TEN, 1YYJ, 1KCQ; S669 3DV0 V129), shifting every later index by one.",
+    "check": "mapping",
+    "first_seen": "S2648",
+    "fix": "drop such residues before renumbering; exclude mutations on them",
+    "valid": true,
+    "detect": "structures: residues without N / CA / C",
+    "repair": "drop such residues before renumbering",
+    "verify": "no mutation sits on a dropped residue; sequence of the model matches the renumbered chain"
+  },
+  {
+    "id": "ligand_hetatm",
+    "title": "Free amino-acid ligand treated as a residue",
+    "description": "3ECA contains a free aspartate (HETATM ASP401) that was appended to the chain and to the PSSM sequence.",
+    "check": "mapping",
+    "first_seen": "S2648",
+    "fix": "drop HETATM records with standard residue names",
+    "valid": true,
+    "detect": "structures: HETATM records with standard residue names",
+    "repair": "drop them",
+    "verify": "chain sequence unchanged elsewhere"
+  },
+  {
+    "id": "force_field_mix",
+    "title": "WT and MT PQR written with different force fields",
+    "description": "CANet/code/structure.py writes the WT PQR with --ff=amber and the MT PQR with --ff=charmm; 97-98% of heavy atoms far from the site differ in charge, so MT-WT charge features (sheaf Laplacian, aux charge sums, FRI, VdW, Coulomb) are mostly force-field artifact.",
+    "check": "far_atom_invariance",
+    "first_seen": "S2648",
+    "fix": "regenerate both PQRs with the same force field (compute_lap_fixed.py)",
+    "valid": true,
+    "detect": "qc.check_far_atom_invariance",
+    "repair": "both PQRs with AMBER (compute_lap_fixed.prepare_amber_folder)",
+    "verify": "atoms far from the site keep their charges"
+  },
+  {
+    "id": "extreme_values",
+    "title": "Feature columns spanning many orders of magnitude",
+    "description": "The PyProtein van der Waals term uses ((ri+rj)^2/d)^12 and reaches 1e16.",
+    "check": "value_range",
+    "first_seen": "S2648",
+    "fix": "train-only scaling with clipping, signed log, or tree models",
+    "valid": true,
+    "detect": "qc.check_value_range",
+    "repair": "flag the family; tree models only",
+    "verify": "-"
+  },
+  {
+    "id": "scaler_blowup",
+    "title": "Train-only scaling blows up nearly constant columns",
+    "description": "With a per-fold StandardScaler, columns almost constant in the training part produced test predictions of ~1e5 for whole proteins.",
+    "check": "prediction_sanity",
+    "first_seen": "S2648",
+    "fix": "clip scaled test values to the training range (scale_with_train)",
+    "valid": true,
+    "detect": "qc.check_prediction_sanity",
+    "repair": "train-only scaling with clipping",
+    "verify": "prediction range within 10x the training range"
+  },
+  {
+    "id": "seen_proteins",
+    "title": "Test proteins also present in training",
+    "description": "61 of 67 S350 proteins occur in the S2648 training part; a per-protein mean alone reaches Pearson 0.51 on S350 and 0.42 in random 5-fold CV.",
+    "check": "protein_overlap",
+    "first_seen": "S350",
+    "fix": "report protein-grouped CV and an external set (S669) next to random CV",
+    "valid": true,
+    "detect": "qc.check_protein_overlap",
+    "repair": "report it; the primary scenario of that test is 'seen proteins'",
+    "verify": "-"
+  },
+  {
+    "id": "sign_convention",
+    "title": "ddG sign conventions differ between tables",
+    "description": "SheafLapNet tables use negative = destabilizing, SAAFEC-STAIR uses mutant minus wild type.",
+    "check": "mapping",
+    "first_seen": "S2648",
+    "fix": "record and unify the sign per dataset",
+    "valid": true,
+    "detect": "qc.check_label_convention",
+    "repair": "flip the sign in the dataset spec",
+    "verify": "label mean has the sign the task card expects"
+  },
+  {
+    "id": "vdw_formula",
+    "title": "CANet PyProtein van der Waals uses (ri+rj)^2/d and bonded pairs",
+    "check": "value_range",
+    "description": "auxphys VdW group sums reach 1e13-1e31 because Protein.cpp line 109 squares the radius sum and keeps 1-2 / 1-3 pairs.",
+    "first_seen": "S2648",
+    "detect": "qc.check_value_range on the feature matrix",
+    "repair": "family auxphys2 (pairwise_terms.py); auxphys keeps the original formula for comparison",
+    "verify": "reimplemented original VdW equals PyProtein on every heavy atom; corrected site sums of tens",
+    "valid": true
+  },
+  {
+    "id": "cpp_reader_resid_1000",
+    "title": "C++ PQR reader misplaces atoms from residue 1000 on",
+    "check": "value_range",
+    "description": "'A1000' merges chain and number; operator>> reads the integer part of x as the residue number (27.132 -> 0.132).",
+    "detect": "compare whitespace and fixed-column parses of the PQR",
+    "repair": "auxphys2 recomputes FRI / Coulomb / VdW from fixed columns",
+    "verify": "emulated C++ reader reproduces PyProtein's arrays exactly",
+    "valid": true
+  },
+  {
+    "id": "long_pdb_tail",
+    "title": "Identifiers after the B-factor run into the element / charge columns",
+    "check": "mapping",
+    "description": "CANet writes '<pdb>_WT' after column 66; identifiers longer than four characters reach columns 77-80 and mkdssp stops.",
+    "detect": "mkdssp failure",
+    "repair": "featurize.dssp_line / structures._standard_tail keep only the element",
+    "verify": "standard lines unchanged; DSSP runs",
+    "valid": true
+  },
+  {
+    "id": "test_rows_in_selection",
+    "title": "Test rows cut from the training table entered the selection",
+    "check": "protocol",
+    "description": "The stability selection used the S350 rows of S2648 although S350 is a test set cut from that table.",
+    "first_seen": "S350",
+    "detect": "a test set is a subset of the training table",
+    "repair": "technique blind_rows_excluded (train rows only)",
+    "verify": "selection fold files contain only training row ids",
+    "valid": true
+  },
+  {
+    "id": "failed_jobs_summarized",
+    "title": "Collecting results without checking for failed jobs",
+    "check": "jobs",
+    "description": "Category-level selection tasks ran out of memory (48 GB); the collect step only waited for pending / running jobs and would have summarized incomplete folds.",
+    "detect": "sacct states other than COMPLETED",
+    "repair": "resubmit failed array tasks with twice the memory (twice at most), otherwise stop",
+    "verify": "every fold file present before summarizing",
+    "valid": true
+  },
+  {
+    "id": "propka_loop",
+    "title": "propka3 loops for hours on one model",
+    "check": "jobs",
+    "description": "S2648 1KDX Y640F MT.",
+    "first_seen": "S2648",
+    "detect": "task time",
+    "repair": "600 s timeout, row recorded as failed (<= 1% rule)",
+    "verify": "failed rows listed in <matrix>_missing.txt",
+    "valid": true
+  },
+  {
+    "id": "ca_only_structure",
+    "title": "Deposited structure holds only C-alpha atoms",
+    "description": "Old entries (1LRP 1987, 1XAS 1994, 1LZ2) carry one CA atom per residue. Every residue is dropped for missing backbone atoms, so no row of the chain maps and all its mutations are lost (40 of 571 rows of S571, 1 of S4346).",
+    "check": "mapping",
+    "first_seen": "S571",
+    "fix": "use another structure of the same protein",
+    "valid": true,
+    "detect": "prepare: the chain reads but no row maps (chain_length 0, dropped_residues 'missing backbone atoms')",
+    "repair": "prepare._replacement_structure: the UniProt accession from the file's own DBREF records, then the AlphaFold model of that protein, then other PDB entries of the same accession, each of their chains",
+    "verify": "kept only when every row of the chain maps with the right wild-type residue (one verified numbering shift allowed); recorded per protein in prepare_report.json as replacement_structure"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "S2648",
+  "task": "stability",
+  "table": "data/external/S2648/S2648.txt",
+  "header": false,
+  "columns": {"protein": 0, "partners": 1, "chain": 2, "wt": 3, "position": 4, "mt": 5, "ph": 6, "label": 7},
+  "numbering": "author",
+  "label": {"name": "ddG", "unit": "kcal/mol", "sign": "negative_is_destabilizing", "type": "regression"},
+  "structures": {"source": "pdb", "dir": "data/external/S2648/pdb"},
+  "role": "train"
+}

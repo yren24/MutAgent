@@ -1,0 +1,125 @@
+[
+  {
+    "id": "reverse_augmentation",
+    "title": "Train with the reverse of every mutation",
+    "kind": "theory",
+    "rationale": "ddG(A->B) = -ddG(B->A): adding each training mutation reversed (features inverted by the descriptor cards' inversion rules, label negated) enforces a known symmetry and balances stabilizing and destabilizing examples.",
+    "applies_if": {
+      "all": [
+        {
+          "fact": "label.type",
+          "eq": "regression"
+        },
+        {
+          "fact": "label.antisymmetric",
+          "eq": true
+        },
+        {
+          "fact": "families.all_invertible",
+          "eq": true
+        }
+      ]
+    },
+    "action": {
+      "antisymmetric": true
+    },
+    "check": {
+      "method": "training_cv",
+      "reference": "all_candidates",
+      "per_scenario": true,
+      "score": "forward",
+      "decide": "keep_unless_measured_worse",
+      "repeats": 3,
+      "rule": "adopted unless the measured change on the training rows is negative, or its 95% CI lies entirely below 0"
+    },
+    "default_if_unconfirmed": false,
+    "test_report": [
+      "forward",
+      "reverse",
+      "total",
+      "r_fr",
+      "delta"
+    ],
+    "status": "active"
+  },
+  {
+    "id": "prior_decision_rule",
+    "title": "Divide class probabilities by the training class frequencies before taking the most probable class",
+    "kind": "theory",
+    "rationale": "With calibrated probabilities, argmax of p(k|x) / prior(k) maximizes the expected balanced accuracy; plain argmax favors the majority class and almost never predicts a rare class.",
+    "applies_if": {
+      "all": [
+        {
+          "fact": "label.type",
+          "eq": "classification"
+        },
+        {
+          "fact": "metric.name",
+          "eq": "balanced_accuracy"
+        },
+        {
+          "fact": "classes.min_fraction",
+          "lt": 0.25
+        }
+      ]
+    },
+    "action": {
+      "decision": "prior"
+    },
+    "check": {
+      "method": "training_cv",
+      "reference": "all_candidates",
+      "per_scenario": true,
+      "score": "same_predictions",
+      "decide": "keep_unless_measured_worse",
+      "repeats": 3,
+      "rule": "adopted unless the measured change on the training rows is negative, or its 95% CI lies entirely below 0"
+    },
+    "default_if_unconfirmed": false,
+    "status": "active"
+  },
+  {
+    "id": "score_weight_cap",
+    "title": "Each protein counts as at most 100 mutations when scoring new-protein folds",
+    "kind": "rule",
+    "rationale": "When a few proteins hold most rows, an unweighted score of a new-protein fold is decided by them alone.",
+    "applies_if": {
+      "fact": "data.top2_protein_fraction",
+      "gt": 0.5
+    },
+    "action": {
+      "score_weight_cap": {
+        "cluster": 100
+      }
+    },
+    "status": "active"
+  },
+  {
+    "id": "blind_rows_excluded",
+    "title": "Test rows cut from the training table never enter selection or cross-validation",
+    "kind": "rule",
+    "rationale": "A test set that is part of the training table (an official blind split, or S350 in S2648) must not influence which families are chosen.",
+    "applies_if": {
+      "fact": "tests.any_subset_of_train",
+      "eq": true
+    },
+    "action": {
+      "train_rows_only": true
+    },
+    "status": "active"
+  },
+  {
+    "id": "primary_scenario",
+    "title": "The scenario of the test set decides which recommendation predicts it",
+    "kind": "rule",
+    "rationale": "Selection runs for new proteins (40% identity clusters) and seen proteins (random folds); a test set whose proteins are in the training data is a seen-protein test, otherwise a new-protein test.",
+    "applies_if": {
+      "always": true
+    },
+    "action": {
+      "derived": "primary_scenario",
+      "seen_fraction_threshold": 0.5
+    },
+    "status": "active"
+  }
+]

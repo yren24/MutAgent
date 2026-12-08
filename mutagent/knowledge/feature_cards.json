@@ -1,0 +1,213 @@
+[
+  {
+    "family": "lapfix",
+    "dims": 3402,
+    "needs_mt_structure": true,
+    "open_source": true,
+    "cost": "seconds per mutation",
+    "note": "AMBER charges for WT and MT",
+    "category": "topology",
+    "scale": "atoms within 10 A of the site",
+    "encodes": "Persistent sheaf Laplacian spectra of element-specific atom sets around the site with atomic partial charges (AMBER for wild type and mutant): multiscale geometry of the local packing together with its electrostatics.",
+    "inversion": "swap3",
+    "inversion_exact": true,
+    "requires": [
+      "structure",
+      "mt_model"
+    ]
+  },
+  {
+    "family": "esm",
+    "dims": 3840,
+    "needs_mt_structure": false,
+    "open_source": true,
+    "cost": "about 1 min per sequence on CPU (estimate)",
+    "note": "global mean embeddings",
+    "category": "pretrained",
+    "scale": "sequence",
+    "encodes": "ESM-2 650M protein language model: mean residue embedding of the mutant and wild-type sequences and their difference; evolutionary and sequence-context information learned from UniRef, no structure.",
+    "inversion": "swap3",
+    "inversion_exact": true,
+    "requires": [
+      "sequence"
+    ]
+  },
+  {
+    "family": "saafec",
+    "dims": 3904,
+    "needs_mt_structure": false,
+    "open_source": true,
+    "cost": "seconds on GPU",
+    "note": "SaProt 650M PDB + ProteinMPNN",
+    "category": "pretrained",
+    "scale": "residue and structural neighborhood",
+    "encodes": "SaProt 650M structure-aware language model (sequence plus Foldseek 3Di structure tokens) at the site, averaged over the chain and over spatial neighbors, plus ProteinMPNN inverse-folding logits at the site (how compatible each amino acid is with the local backbone) and their wild-type / mutant log-probabilities.",
+    "inversion": "saafec",
+    "inversion_exact": false,
+    "requires": [
+      "structure"
+    ],
+    "inversion_note": "SaProt embeddings and ProteinMPNN logits of the WT structure are kept in the reverse; only one-hots and ln p(wt) / ln p(mut) swap"
+  },
+  {
+    "family": "ph",
+    "dims": 3294,
+    "needs_mt_structure": true,
+    "open_source": true,
+    "cost": "1-2 s per mutation",
+    "note": "persistent homology, C/N/O within 10 A, 0-12 A, step 0.2",
+    "category": "topology",
+    "scale": "atoms within 10 A of the site",
+    "encodes": "Persistent homology barcodes of element-specific atom sets around the site: connected components, loops and cavities across distance scales (local packing and voids).",
+    "inversion": "swap3",
+    "inversion_exact": true,
+    "requires": [
+      "structure",
+      "mt_model"
+    ]
+  },
+  {
+    "family": "pl",
+    "dims": 13176,
+    "needs_mt_structure": true,
+    "open_source": true,
+    "cost": "1-2 s per mutation",
+    "note": "persistent Laplacian, same grid",
+    "category": "topology",
+    "scale": "atoms within 10 A of the site",
+    "encodes": "Persistent combinatorial Laplacian spectra of the same complexes: the topological features of ph plus their geometric (harmonic and non-harmonic) shape information.",
+    "inversion": "swap3",
+    "inversion_exact": true,
+    "requires": [
+      "structure",
+      "mt_model"
+    ]
+  },
+  {
+    "family": "ca",
+    "dims": 3294,
+    "needs_mt_structure": true,
+    "open_source": true,
+    "cost": "1-2 s per mutation",
+    "note": "commutative algebra facet curves",
+    "category": "topology",
+    "scale": "atoms within 10 A of the site",
+    "encodes": "Facet-based combinatorial Laplacian of alpha complexes of the local environment: surface-like shape of the packing around the site.",
+    "inversion": "swap3",
+    "inversion_exact": true,
+    "requires": [
+      "structure",
+      "mt_model"
+    ]
+  },
+  {
+    "family": "fprc",
+    "dims": 32940,
+    "needs_mt_structure": true,
+    "open_source": true,
+    "cost": "1-2 s per mutation",
+    "note": "Forman persistent Ricci curvature",
+    "category": "topology",
+    "scale": "atoms within 10 A of the site",
+    "encodes": "Forman persistent Ricci curvature of the element-specific contact graphs across scales: how densely and how branched the local contact network is.",
+    "inversion": "swap3",
+    "inversion_exact": true,
+    "requires": [
+      "structure",
+      "mt_model"
+    ]
+  },
+  {
+    "family": "eic",
+    "dims": 16470,
+    "needs_mt_structure": true,
+    "open_source": true,
+    "cost": "1-2 s per mutation",
+    "note": "element-interactive curvature",
+    "category": "topology",
+    "scale": "atoms within 10 A of the site",
+    "encodes": "Element-specific interactive curvature: curvatures of smooth interaction surfaces between element types around the site (shape of contacts between, e.g., carbon and oxygen atoms).",
+    "inversion": "swap3",
+    "inversion_exact": true,
+    "requires": [
+      "structure",
+      "mt_model"
+    ]
+  },
+  {
+    "family": "strctx",
+    "dims": 46,
+    "needs_mt_structure": false,
+    "open_source": true,
+    "cost": "mkdssp on the WT chain",
+    "note": "Alexov lab (SAMPDI-3Dv2, SAAMBE): DSSP accessibility, phi, psi at the WT site, chain SS composition, AAindex3 contact sums within 8 A; 52 columns before dedup (6 contact potentials inside the family)",
+    "category": "aux",
+    "scale": "site",
+    "encodes": "Structural context of the site: DSSP relative solvent accessibility and secondary structure, and AAindex3 contact-potential sums of the wild-type and mutant residues with their neighbors.",
+    "inversion": "strctx",
+    "inversion_exact": false,
+    "requires": [
+      "structure"
+    ],
+    "inversion_note": "WT-site structure columns kept; AAindex3 contact sums (MT - WT) negated"
+  },
+  {
+    "family": "auxphys",
+    "category": "aux",
+    "dims": 599,
+    "scale": "site, neighborhood and whole protein",
+    "encodes": "Physics and residue descriptors from the PQR structures: partial-charge sums, flexibility-rigidity index, van der Waals and Coulomb sums by element type, pKa shifts of titratable residues (propka), environment counts, secondary structure at the site, residue property changes. Original CANet version, kept for comparison: its van der Waals term uses ratio (ri+rj)^2/d and includes bonded pairs, so the 45 VdW columns reach 1e13 and carry no physics; for proteins with residue numbers >= 1000 the C++ reader also misplaces atoms.",
+    "inversion": "aux",
+    "inversion_exact": false,
+    "requires": [
+      "structure",
+      "mt_model"
+    ],
+    "inversion_note": "environment counts are kept in the reverse",
+    "known_issues": [
+      "vdw_formula",
+      "cpp_reader_resid_1000"
+    ],
+    "status": "comparison"
+  },
+  {
+    "family": "auxphys2",
+    "category": "aux",
+    "dims": 599,
+    "scale": "site, neighborhood and whole protein",
+    "encodes": "The auxphys descriptors with the pairwise terms corrected: van der Waals as (r0/d)^12 - 2 (r0/d)^6 with r0 = ri + rj, summed over non-bonded heavy-atom pairs within 10 A (1-2 and 1-3 bonded pairs excluded), so it measures packing and clashes around the site; FRI and Coulomb sums use the correct coordinates. Other columns as auxphys.",
+    "inversion": "aux",
+    "inversion_exact": false,
+    "requires": [
+      "structure",
+      "mt_model"
+    ],
+    "inversion_note": "environment counts are kept in the reverse"
+  },
+  {
+    "family": "pssmwt",
+    "category": "aux",
+    "dims": 10,
+    "scale": "site",
+    "encodes": "Position-specific scoring matrix of the wild-type sequence from PSI-BLAST on UniRef50: conservation of the site and how acceptable the wild-type and mutant residues are in homologs.",
+    "inversion": "pssm",
+    "inversion_exact": false,
+    "requires": [
+      "sequence"
+    ],
+    "inversion_note": "the WT PSSM stands in for the mutant's"
+  },
+  {
+    "family": "pssmsp",
+    "category": "aux",
+    "dims": 10,
+    "scale": "site",
+    "encodes": "The same PSSM columns from a Swiss-Prot search (36-59x faster, fewer and better-curated homologs).",
+    "inversion": "pssm",
+    "inversion_exact": false,
+    "requires": [
+      "sequence"
+    ],
+    "inversion_note": "the WT PSSM stands in for the mutant's"
+  }
+]
